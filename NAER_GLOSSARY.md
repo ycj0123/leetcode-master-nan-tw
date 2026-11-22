@@ -145,7 +145,7 @@
 | complete binary tree | 完全二元樹 | 完全二元樹 | 8 |
 | configuration | 組態 | 組態；組態確認 | 8 |
 | in degree | 輸入度 | 輸入度 | 8 |
-| library function | 程式館函數 | 程式館函數 | 8 |
+| library function | 函式庫函式 | 程式館函數 | 8 |
 | quick sort | 快速排序 | 快速分類；快速排序 | 8 |
 | stack space | 堆疊空間 | 堆疊空間 | 8 |
 | brute force method | 蠻力法 | 蠻力法 | 7 |
@@ -290,7 +290,7 @@
 | slicing | 切片 | 切片 | 2 |
 | sorted array | 已排序陣列 | 已排序陣列 | 2 |
 | standard input | 標準輸入 | 標準輸入 | 2 |
-| standard library | 標準程式館 | 標準程式館 | 2 |
+| standard library | 標準函式庫 | 標準程式館 | 2 |
 | state transition | 狀態變遷 | 狀態變遷 | 2 |
 | structure | 結構 | 結構 | 2 |
 | symmetry | 對稱性 | 對稱性 | 2 |
@@ -361,7 +361,7 @@
 | key code | 鍵碼 | 鍵碼 | 1 |
 | key-value | 鍵值 | 關鍵碼值；鍵值 | 1 |
 | leading zero | 前導零 | 前導零 | 1 |
-| library | 程式館 | 程式館 | 1 |
+| library | 函式庫 | 程式館 | 1 |
 | linear probing | 和線性探測法 | 線性探測 | 1 |
 | local optimization | 局部最佳化 | 局部最佳化 | 1 |
 | Manhattan distance | 曼哈坦距離 | 曼哈坦距離 | 1 |

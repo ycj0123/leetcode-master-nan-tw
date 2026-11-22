@@ -65,7 +65,7 @@
 
 測試硬體：2015 年 MacPro，CPU 組態：2.7 GHz Dual-Core Intel Core i5
 
-實作三個函數（function），時間複雜度（time complexity）分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
+實作三個函式（function），時間複雜度（time complexity）分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
 
 ```CPP
 // O(n)
@@ -104,7 +104,7 @@ void function3(long long n) {
 
 ```
 
-來看一下這三個函數隨著 n 的規模變化，耗時會產生多大的變化，先測 function1 ，就把 function2 和 function3 註解掉
+來看一下這三個函式隨著 n 的規模變化，耗時會產生多大的變化，先測 function1 ，就把 function2 和 function3 註解掉
 
 ```CPP
 int main() {

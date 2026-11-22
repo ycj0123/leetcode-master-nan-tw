@@ -78,7 +78,7 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
 }
 ```
 
-這個函數（function）最後回傳的指標就是根節點（root node）的指標，這就是傳入二元樹的格式了，也就是 LeetCode 上的測試案例輸入格式，如圖：
+這個函式（function）最後回傳的指標就是根節點（root node）的指標，這就是傳入二元樹的格式了，也就是 LeetCode 上的測試案例輸入格式，如圖：
 
 ![](../../pics/algo/20210914224422.png)
 

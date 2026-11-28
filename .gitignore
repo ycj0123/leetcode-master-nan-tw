@@ -5,3 +5,6 @@
 .cache
 *.iml
 __pycache__
+*.ods
+*.xlsx
+!practice_tracker.ods

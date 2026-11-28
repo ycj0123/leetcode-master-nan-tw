@@ -1,71 +1,71 @@
-* [做專案（多個 C++、Java、Go、測開、前端專案）](https://www.programmercarl.com/other/kstar.html)
-* [刷演算法（兩個月高強度學演算法）](https://www.programmercarl.com/xunlian/xunlianying.html)
-* [背八股（40 天挑戰高頻面試題）](https://www.programmercarl.com/xunlian/bagu.html)
+* [做專案（濟个 C++、Java、Go、測開、front end 專案）](https://www.programmercarl.com/other/kstar.html)
+* [刷 algorithm（兩個月高強度學 algorithm）](https://www.programmercarl.com/xunlian/xunlianying.html)
+* [背八股（40 工挑戰高頻面試題）](https://www.programmercarl.com/xunlian/bagu.html)
 
 
-# 程式提交之後為什麼會超時？O(n) 的演算法會超時，n 究竟是多大？
+# 程式提交了後為啥物會 time out？O(n) 的 algorithm 會 time out，n 究竟是偌大？
 
 
 
-一些同學可能對電腦運行的速度還沒有概念，就是感覺電腦運行速度應該會很快，那麼在 LeetCode 上做演算法題目的時候為什麼會超時呢？
+寡同學可能對 computer 運行的速度猶無概念，就是感覺 computer 運行速度應該會真緊，按呢佇 LeetCode 頂面做 algorithm 題目的時陣為啥物會 time out 呢？
 
-電腦究竟 1s 可以執行多少次操作呢？ 接下來探討一下這個問題。
+computer 究竟 1s 會當執行偌濟擺操作呢？紲落來探討一下這个問題。
 
-## 超時是怎麼回事
+## time out 是按怎一回事
 
-![程序超時](../pics/algo/20200729112716117.png)
+![程序 time out](../pics/algo/20200729112716117.png)
 
-大家在 LeetCode 上練習演算法的時候應該都遇到過一種錯誤是「超時」。
+逐家佇 LeetCode 頂面練習 algorithm 的時陣應該攏拄過一種 bug 是「time out」。
 
-也就是說程式運行的時間超過了規定的時間，一般 OJ（online judge）的超時時間就是 1s，也就是測試案例資料輸入後最多要 1s 內得到結果，暫時還不清楚 LeetCode 的判題規則，下文為了方便講解，暫定超時時間就是 1s。
+也就是講程式運行的時間超過了規定的時間，一般 OJ（online judge）的 time out 時間就是 1s，也就是 test case data 輸入了後上濟愛 1s 內底得著結果，暫時猶無清楚 LeetCode 的判題規則，下底為著方便講解，暫定 time out 時間就是 1s。
 
-如果寫出了一個 O(n) 的演算法 ，其實可以估算出來 n 是多大的時候演算法的執行時間就會超過 1s 了。
+若是寫出了一个 O(n) 的 algorithm，其實會當估算出來 n 是偌大的時陣 algorithm 的執行時間就會超過 1s 矣。
 
-如果 n 的規模已經足夠讓 O(n) 的演算法運行時間超過了 1s，就應該考慮 log(n) 的解法了。
+若是 n 的規模已經夠予 O(n) 的 algorithm 運行時間超過了 1s，就應該考慮 log(n) 的解法矣。
 
-## 從硬體組態看電腦的效能
+## 對硬體 configuration 看 computer 的效能
 
-電腦的運算速度主要看 CPU 的組態（configuration），以 2015 年 MacPro 為例，CPU 組態：2.7 GHz Dual-Core Intel Core i5 。
+computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro 為例，CPU configuration：2.7 GHz Dual-Core Intel Core i5。
 
-也就是 2.7 GHz 雙核 i5 處理器，GHz 是指什麼呢，1Hz = 1/s，1Hz 是 CPU 的一次脈衝（可以理解為一次改變狀態，也叫時脈週期），稱之為赫茲，那麼 1GHz 等於多少赫茲呢
+也就是 2.7 GHz 雙核 i5 處理器，GHz 是指啥物呢，1Hz = 1/s，1Hz 是 CPU 的一擺脈衝（會當理解做一擺改變狀態，嘛叫做時脈週期），稱之為赫茲，按呢 1GHz 平平偌濟赫茲呢
 
 * 1GHz（吉赫）= 1000MHz（兆赫）
 * 1MHz（兆赫）= 1 百萬赫茲
 
-所以 1GHz = 10 億 Hz，表示 CPU 可以一秒脈衝 10 億次（有 10 億個時脈週期），這裡不要簡單理解一個時脈週期就是一次 CPU 運算。
+所以 1GHz = 10 億 Hz，表示 CPU 會當一秒脈衝 10 億擺（有 10 億个時脈週期），遮毋通簡單理解一个時脈週期就是一擺 CPU 運算。
 
-例如 1 + 2 = 3，CPU 要執行四次才能完成這個操作，步驟一：把 1 放入暫存器，步驟二：把 2 放入暫存器，步驟三：做加法，步驟四：保存 3。
-
-
-而且電腦的 CPU 也不會只運行在我們自己寫的程式上，同時 CPU 也要執行電腦的各種處理程序（process）任務等等，我們的程式僅僅是其中的一個處理程序而已。
+例如 1 + 2 = 3，CPU 愛執行四擺才會當完成這个操作，步驟一：共 1 囥入去 register，步驟二：共 2 囥入去 register，步驟三：做加法，步驟四：保存 3。
 
 
-所以我們的程式在電腦上究竟 1s 真正能執行多少次操作呢？
+而且 computer 的 CPU 嘛袂干焦運行佇咱家己寫的程式頂面，同時 CPU process 任務等等，咱的程式干焦是其中的一个處理程序爾爾。
 
-## 做個測試實驗
 
-在寫測試程式測 1s 內處理多大數量級資料的時候，有三點需要注意：
+所以咱的程式佇 computer 頂面究竟 1s 真正會當執行偌濟擺操作呢？
 
-* CPU 執行每條指令所需的時間實際上並不相同，例如 CPU 執行加法和乘法操作的耗時實際上都是不一樣的。
-* 現在大多電腦系統的記憶體（memory）管理都有快取（cache）技術，所以頻繁存取相同位址（address）的資料和存取不相鄰元素（element）所需的時間也是不同的。
-* 電腦同時運行多個程式，每個程式裡還有不同的處理程序執行緒（thread）在搶佔資源。
+## 做一个測試實驗
 
-儘管有很多因素影響，但是還是可以對自己程式的運行時間有一個大體的評估的。
+佇寫測試程式測 1s 內底處理偌大數量級 data 的時陣，有三點需要注意：
 
-引用《演算法 4》裡面的一段話：
+* CPU 執行逐條指令所需的時間實際上並無仝，例如 CPU 執行加法佮乘法操作的耗時實際上攏是無仝的。
+* 這馬大多 computer 系統的 memory 管理攏有 cache 技術，所以頻繁存取相仝 address 的 data 佮存取無相鄰 element 所需的時間嘛是無仝的。
+* computer 同時運行濟个程式，逐个 thread 佇搶佔資源。
 
-* 火箭科學家需要大致知道一枚試射火箭的著陸點是在大海裡還是在城市中；
-* 醫學研究者需要知道一次藥物測試是會殺死還是會治癒實驗對象；
+儘管有真濟因素影響，毋過猶是會當對家己程式的運行時間有一个大體的評估。
 
-所以**任何開發電腦程式的軟體工程師都應該能夠估計這個程式的運行時間是一秒鐘還是一年**。
+引用《algorithm 4》內底的一段話：
 
-這個是最基本的，所以以上誤差就不算事了。
+* 火箭科學家需要大致知影一枚試射火箭的著陸點是佇大海內底抑是佇城市中；
+* 醫學研究者需要知影一擺藥物測試是會刣死抑是會治好實驗對象；
+
+所以**任何開發 computer 程式的 software engineer 攏應該會當估計這个程式的運行時間是一秒鐘抑是一年**。
+
+這个是上基本的，所以以上誤差就毋算啥物代誌矣。
 
 以下以 C++ 程式碼為例：
 
-測試硬體：2015 年 MacPro，CPU 組態：2.7 GHz Dual-Core Intel Core i5
+測試硬體：2015 年 MacPro，CPU configuration：2.7 GHz Dual-Core Intel Core i5
 
-實作三個函式（function），時間複雜度（time complexity）分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
+實作三个 function，time complexity 分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
 
 ```CPP
 // O(n)
@@ -96,7 +96,7 @@ void function2(long long n) {
 void function3(long long n) {
     long long k = 0;
     for (long long i = 0; i < n; i++) {
-        for (long long j = 1; j < n; j = j*2) { // 注意這裡 j=1
+        for (long long j = 1; j < n; j = j*2) { // 注意遮 j=1
             k++;
         }
     }
@@ -104,11 +104,11 @@ void function3(long long n) {
 
 ```
 
-來看一下這三個函式隨著 n 的規模變化，耗時會產生多大的變化，先測 function1 ，就把 function2 和 function3 註解掉
+來看一下這三个 function 隨著 n 的規模變化，耗時會產生偌大的變化，先測 function1，就共 function2 佮 function3 comment 掉
 
 ```CPP
 int main() {
-    long long n; // 資料規模
+    long long n; // data 規模
     while (1) {
         cout << "輸入n：";
         cin >> n;
@@ -127,31 +127,31 @@ int main() {
 }
 ```
 
-來看一下運行的效果，如下圖：
+來看一下運行的效果，像下跤按呢圖：
 
-![程序超時2](../pics/algo/20200729200018460.png)
+![程序 time out2](../pics/algo/20200729200018460.png)
 
-O(n) 的演算法，1s 內大概電腦可以運行 5 * (10^8) 次計算，可以推測一下 O(n^2) 的演算法應該 1s 可以處理的數量級的規模是 5 * (10^8) 開根號，實驗資料如下。
+O(n) 的 algorithm，1s 內底大概 computer 會當運行 5 * (10^8) 擺計算，會當推測一下 O(n^2) 的 algorithm 應該 1s 會當處理的數量級的規模是 5 * (10^8) 開根號，實驗 data 像下跤按呢。
 
-![程序超時3](../pics/algo/2020072919590970.png)
+![程序 time out3](../pics/algo/2020072919590970.png)
 
-O(n^2) 的演算法，1s 內大概電腦可以運行 22500 次計算，驗證了剛剛的推測。
+O(n^2) 的 algorithm，1s 內底大概 computer 會當運行 22500 擺計算，驗證了拄仔的推測。
 
-再推測一下 O(nlogn) 的話， 1s 可以處理的資料規模是什麼呢？
+閣推測一下 O(nlogn) 的話，1s 會當處理的 data 規模是啥物呢？
 
-理論上應該是比 O(n) 少一個數量級，因為 logn 的複雜度 其實是很快，看一下實驗資料。
+理論上應該是比 O(n) 少一个數量級，因為 logn 的複雜度其實是真緊，看一下實驗 data。
 
-![程序超時4](../pics/algo/20200729195729407.png)
+![程序 time out4](../pics/algo/20200729195729407.png)
 
-O(nlogn) 的演算法，1s 內大概電腦可以運行 2 * (10^7) 次計算，符合預期。
+O(nlogn) 的 algorithm，1s 內底大概 computer 會當運行 2 * (10^7) 擺計算，符合預期。
 
-這是在我個人 PC 上測出來的資料，不能說是十分精確，但數量級是差不多的，大家也可以在自己的電腦上測一下。
+這是佇我個人 PC 頂面測出來的 data，袂當講是十分精確，毋過數量級是差無濟的，逐家嘛會當佇家己的 computer 頂面測一下。
 
-**整體測試資料整理如下：**
+**整體 test data 整理像下跤按呢：**
 
-![程序超時1](../pics/algo/20201208231559175.png)
+![程序 time out1](../pics/algo/20201208231559175.png)
 
-至於 O(log n) 和 O(n^3) 等等這些時間複雜度在 1s 內可以處理多大的資料規模，大家可以自己寫一寫程式碼去測一下了。
+抑若 O(log n) 佮 O(n^3) 等等這寡 time complexity 佇 1s 內底會當處理偌大的 data 規模，逐家會當家己寫一寫程式碼去測一下矣。
 
 ## 完整測試程式碼
 
@@ -183,13 +183,13 @@ void function2(long long n) {
 void function3(long long n) {
     long long k = 0;
     for (long long i = 0; i < n; i++) {
-        for (long long j = 1; j < n; j = j*2) { // 注意這裡 j=1
+        for (long long j = 1; j < n; j = j*2) { // 注意遮 j=1
             k++;
         }
     }
 }
 int main() {
-    long long n; // 資料規模
+    long long n; // data 規模
     while (1) {
         cout << "輸入n：";
         cin >> n;
@@ -212,12 +212,11 @@ int main() {
 
 ## 總結
 
-本文詳細分析了在 LeetCode 上做題程式為什麼會有超時，以及從硬體組態上大體知道 CPU 的執行速度，然後親自做一個實驗來看看 O(n) 的演算法，跑一秒鐘，這個 n 究竟是多大，最後給出不同時間複雜度，一秒內可以運算出來的 n 的大小。
+本文詳細分析了佇 LeetCode 頂面做題程式為啥物會有 time out，以及對硬體 configuration 頂面大體知影 CPU 的執行速度，然後親自做一个實驗來看看 O(n) 的 algorithm，走一秒鐘，這个 n 究竟是偌大，最後予出無仝 time complexity，一秒內底會當運算出來的 n 的大細。
 
-建議讀者們也都自己做一做實驗，測一測，看看是不是和我的測出來的結果差不多。
+建議讀者們嘛攏家己做一做實驗，測一測，看覓仔是毋是佮我測出來的結果差無濟。
 
-這樣，大家應該對程式超時時候的資料規模有一個整體的認識了。
-
+按呢，逐家應該對程式 time out 時陣的 data 規模有一个整體的捌矣。
 
 
 

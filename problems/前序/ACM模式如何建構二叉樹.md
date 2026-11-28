@@ -1,74 +1,74 @@
 
-# LeetCode 上如何自己建構二元樹輸入測試案例？
+# 佇 LeetCode 頂面按怎家己建構 binary tree 輸入 test case？
 
-**這裡給大家推薦 ACM 模式練習網站**：[kamacoder.com](https://kamacoder.com)，把上面的題目刷完，ACM 模式就沒問題了。
+**遮共逐家推薦 ACM 模式練習網站**：[kamacoder.com](https://kamacoder.com)，共頂面的題目刷了，ACM 模式就無問題矣。
 
-經常有錄友問，二元樹（binary tree）的題目中輸入測試案例（test case）在 ACM 模式下應該怎麼建構呢？
+定定有錄友問，binary tree 的題目中輸入 test case 佇 ACM 模式下面應該欲按怎建構呢？
 
-LeetCode 上的題目，輸入測試案例就給了一個陣列（array），怎麼就能建構成二元樹呢？
+LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當建構成 binary tree 呢？
 
-這次就給大家好好講一講！
+這擺就共逐家好好仔講一擺！
 
-就拿最近公眾號（WeChat Official Account）上二元樹的打卡題目來說：
+就提最近公眾號（WeChat Official Account）頂面 binary tree 的打卡題目來講：
 
-[538.把二元搜尋樹轉換為累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw)
+[538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw)
 
-其輸入測試案例，就是用一個陣列來表述二元樹，如下：
+伊的輸入 test case，就是用一隻 array 來表述 binary tree，像下跤按呢：
 
 ![](../../pics/algo/20210914222335.png)
 
-一直跟著公眾號學演算法的錄友應該知道，我在[二元樹：建構二元樹登場！](https://mp.weixin.qq.com/s/Dza-fqjTyGrsRw4PWNKdxA)，已經講過，**只有中序與後序和中序與前序可以確定一棵唯一的二元樹。前序和後序是不能確定唯一的二元樹的**。
+一直綴著公眾號學 algorithm 的錄友應該知影，我佇 [binary tree：建構 binary tree 登場！](https://mp.weixin.qq.com/s/Dza-fqjTyGrsRw4PWNKdxA)，已經講過，**干焦 inorder 佮 postorder，以及 inorder 佮 preorder 會當確定一欉唯一的 binary tree。preorder 佮 postorder 是袂當確定唯一的 binary tree 的**。
 
-那麼[538.把二元搜尋樹轉換為累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw)的範例中，為什麼一個序列（sequence）（陣列或者是字串（string））就可以確定二元樹了呢？
+按呢 [538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw) 的例當中，是按怎一个 sequence（array 抑是 string）就會當確定 binary tree 矣呢？
 
-很明顯，是系統後台直接明確了建構規則。
+真明顯，是系統後台直接明確了建構規則。
 
-再看一下這個輸入序列和對應的二元樹。
+閣看一擺這个輸入 sequence 佮對應的 binary tree。
 ![](../../pics/algo/20210914222335.png)
 
-從二元樹推導到序列，大家可以發現這就是層次序走訪（level order traversal）。
+對 binary tree 推導到 sequence，逐家會當發現這就是 level order traversal。
 
-但從序列推導到二元樹，很多同學就看不懂了，這得怎麼轉換呢。
+毋過對 sequence 推導到 binary tree，真濟同學就看袂捌矣，這愛按怎轉換呢。
 
-我在 [關於二元樹，你該了解這些！](https://mp.weixin.qq.com/s/q_eKfL8vmSbSFcptZ3aeRA)已經詳細講過，二元樹可以有兩種儲存方式，一種是鏈式儲存（linked storage），另一種是順序儲存器（sequential storage）。
+我佇 [有關 binary tree，你該了解這些！](https://mp.weixin.qq.com/s/q_eKfL8vmSbSFcptZ3aeRA) 已經詳細講過，binary tree 會當有兩種儲存方式，一種是 linked storage，另外一種是 sequential storage。
 
-鏈式儲存就是大家熟悉的二元樹，用指標（pointer）指向左右子節點（child node）。
+linked storage 就是逐家熟似的 binary tree，用指標指向左右 child node。
 
-順序儲存器就是用一個陣列來存二元樹，其方式如圖所示：
+sequential storage 就是用一隻 array 來存 binary tree，伊的方式親像圖所示：
 
 ![](../../pics/algo/20210914223147.png)
 
-那麼此時大家是不是應該知道了，陣列如何轉化成二元樹了。**如果父節點（father node）的陣列索引（index）是 i，那麼它的左子節點索引就是 i * 2 + 1，右子節點索引就是 i * 2 + 2**。
+按呢這時陣逐家敢毋是應該知影矣，array 按怎轉化成 binary tree 矣。**若是 father node 的 array index 是 i，按呢伊的左 child node index 就是 i * 2 + 1，右 child node index 就是 i * 2 + 2**。
 
-那麼這裡又有同學疑惑了，這些我都懂了，但我還是不知道應該怎麼建構。
+按呢遮又有同學疑惑矣，遮的我都捌矣，毋過我猶是毋知影應該按怎建構。
 
-來，咱們上程式碼。昨天晚上快速敲了一遍實作程式碼。
+來，咱來上程式碼。昨昏暗緊共實作程式碼拍一擺。
 
-具體過程看註解：
+具體過程看 comment：
 
 ```CPP
-// 根據陣列建構二元樹
+// 根據 array 建構 binary tree
 TreeNode* construct_binary_tree(const vector<int>& vec) {
     vector<TreeNode*> vecTree (vec.size(), NULL);
     TreeNode* root = NULL;
-    // 把輸入數值陣列，先轉化為二元樹節點陣列
+    // 共輸入數值 array，先轉化做 binary tree node array
     for (int i = 0; i < vec.size(); i++) {
         TreeNode* node = NULL;
         if (vec[i] != -1) node = new TreeNode(vec[i]); // 用 -1 表示 null
         vecTree[i] = node;
         if (i == 0) root = node;
     }
-    // 遍歷一遍，根據規則左右孩子賦值就可以了
-    // 注意這裡 結束規則是 i * 2 + 1 < vec.size()，避免空指標
-    // 為什麼結束規則不能是 i * 2 + 2 < arr.length 呢?
-    // 如果 i * 2 + 2 < arr.length 是終止條件
-    // 那麼 i * 2 + 1 這個符合條件的節點就被忽略掉了
-    // 例如 [2,7,9,-1,1,9,6,-1,-1,10] 這樣的一個二元樹，最後的 10 就會被忽略掉
-    // 遍歷一遍，根據規則左右孩子賦值就可以了
+    // traverse 一擺，根據規則左右孩子 assignment 著會使矣
+    // 注意遮 結束規則是 i * 2 + 1 < vec.size()，避免 null pointer
+    // 是按怎結束規則袂當是 i * 2 + 2 < arr.length 呢?
+    // 若是 i * 2 + 2 < arr.length 是 termination condition
+    // 按呢 i * 2 + 1 這个符合條件的 node 就去予忽略掉矣
+    // 例如 [2,7,9,-1,1,9,6,-1,-1,10] 按呢的一欉 binary tree，最後的 10 就會去予忽略掉
+    // traverse 一擺，根據規則左右孩子 assignment 著會使矣
            
     for (int i = 0; i * 2 + 1 < vec.size(); i++) {
         if (vecTree[i] != NULL) {
-            // 順序儲存轉 linked storage 關鍵邏輯
+            // sequential storage 轉 linked storage 關鍵 logic
             vecTree[i]->left = vecTree[i * 2 + 1];
             if(i * 2 + 2 < vec.size())
             vecTree[i]->right = vecTree[i * 2 + 2];
@@ -78,27 +78,27 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
 }
 ```
 
-這個函式（function）最後回傳的指標就是根節點（root node）的指標，這就是傳入二元樹的格式了，也就是 LeetCode 上的測試案例輸入格式，如圖：
+這个 function 最後 return 的指標就是 root node 的指標，這就是傳入 binary tree 的格式矣，也就是 LeetCode 頂面的 test case 輸入格式，親像圖：
 
 ![](../../pics/algo/20210914224422.png)
 
-也有不少同學在做 ACM 模式的題目，就經常疑惑：
+也有袂少同學佇做 ACM 模式的題目，就定定疑惑：
 
-* 讓我傳入數值，我會！
-* 讓我傳入陣列，我會！
-* 讓我傳入鏈接串列（linked list），我也會！
-* **讓我傳入二元樹，我懵了，啥？傳入二元樹？二元樹怎麼傳？**
+* 予我傳入數值，我會曉！
+* 予我傳入 array，我會曉！
+* 予我傳入 linked list，我也會曉！
+* **予我傳入 binary tree，我憒去矣，啥？傳入 binary tree？binary tree 按怎傳？**
 
-其實傳入二元樹，就是傳入二元樹的根節點的指標，和傳入鏈接串列都是一個邏輯。
+其實傳入 binary tree，就是傳入 binary tree 的 root node 的指標，佮傳入 linked list 攏是仝一个 logic。
 
-這種現象主要就是大家對 ACM 模式過於陌生，說實話，ACM 模式才真正地考驗程式碼能力（注意不是演算法能力），而 LeetCode 的核心程式碼模式總有一種不夠徹底的感覺。
+這款現象主要就是逐家對 ACM 模式傷過生份，講實在的，ACM 模式才真正咧考驗程式碼能力（注意毋是 algorithm 能力），而 LeetCode 的核心程式碼模式總有一種無夠徹底的感覺。
 
-所以，如果大家對 ACM 模式不夠了解，一定要多去練習！
+所以，若是逐家對 ACM 模式無夠了解，一定愛較捷去練習！
 
-那麼以上的程式碼，我們根據陣列建構二元樹，接下來我們再把這個二元樹印出來，看看是不是我們輸入的二元樹結構，這裡就用到了層次序走訪，我們在[二元樹：層次序走訪登場！](https://mp.weixin.qq.com/s/4-bDKi7SdwfBGRm9FYduiA)中講過。
+按呢頂面的程式碼，咱根據 array 建構 binary tree，紲落來咱閣共這欉 binary tree 印出來，看覓敢是咱輸入的 binary tree 結構，遮就用著了 level order traversal，咱佇 [binary tree：level order traversal 登場！](https://mp.weixin.qq.com/s/4-bDKi7SdwfBGRm9FYduiA) 中講過。
 
 
-完整測試程式碼如下：
+完整測試程式碼像下跤按呢：
 
 ```CPP
 #include <iostream>
@@ -113,7 +113,7 @@ struct TreeNode {
     TreeNode(int x) : val(x), left(NULL), right(NULL) {}
 };
 
-// 根據陣列建構二元樹
+// 根據 array 建構 binary tree
 TreeNode* construct_binary_tree(const vector<int>& vec) {
     vector<TreeNode*> vecTree (vec.size(), NULL);
     TreeNode* root = NULL;
@@ -133,7 +133,7 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
     return root;
 }
 
-// 層次序印出二元樹
+// 照 level order 印出 binary tree
 void print_binary_tree(TreeNode* root) {
     queue<TreeNode*> que;
     if (root != NULL) que.push(root);
@@ -149,7 +149,7 @@ void print_binary_tree(TreeNode* root) {
                 que.push(node->left);
                 que.push(node->right);
             }
-            // 這裡的處理邏輯是為了把 null 節點印出來，用 -1 表示 null
+            // 遮的處理 logic 是為著欲共 null node 印出來，用 -1 表示 null
             else vec.push_back(-1);
         }
         result.push_back(vec);
@@ -163,7 +163,7 @@ void print_binary_tree(TreeNode* root) {
 }
 
 int main() {
-    // 注意本程式碼沒有考慮輸入異常資料的情況
+    // 注意本程式碼無考慮輸入 exception data 的情況
     // 用 -1 來表示 null
     vector<int> vec = {4,1,6,0,2,5,7,-1,-1,-1,3,-1,-1,-1,8};
     TreeNode* root = construct_binary_tree(vec);
@@ -172,44 +172,44 @@ int main() {
 
 ```
 
-可以看出我們傳入的陣列是：`{4,1,6,0,2,5,7,-1,-1,-1,3,-1,-1,-1,8}`，這裡是用 -1 來表示 `null`，
+會當看出咱傳入的 array 是：`{4,1,6,0,2,5,7,-1,-1,-1,3,-1,-1,-1,8}`，遮是用 -1 來表示 `null`，
 
-和 [538.把二元搜尋樹轉換為累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw) 中的輸入是一樣的
+佮 [538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw) 中的輸入是仝款的
 
 ![](../../pics/algo/20210914222335.png)
 
-這裡可能又有同學疑惑，你這不一樣啊，題目是 `null`，你為什麼用 -1。
+遮可能又有同學疑惑，你這無仝款啊，題目是 `null`，你是按怎用 -1。
 
-用 -1 表示 `null` 為了方便舉例，如果非要和 LeetCode 輸入一模一樣的，就是簡單的字串處理，把 `null` 替換為 -1 就行了。
+用 -1 表示 `null` 是為著方便舉例，若是硬欲佮 LeetCode 輸入一模一樣的，就是簡單的 string 處理，共 `null` 替換做 -1 著好矣。
 
-再來看測試程式碼輸出的效果：
+閣來看測試程式碼輸出的效果：
 
 ![](../../pics/algo/20210914230045.png)
 
-可以看出和題目中輸入測試案例這個圖是一模一樣的。只不過題目中圖沒有把空節點（null node）畫出來而已。
+會當看出佮題目中輸入 test case 這張圖是一模一樣的。干焦題目中圖無共 null node 畫出來爾爾。
 
 ![](../../pics/algo/20210914230118.png)
 
-大家可以拿我的程式碼去測試一下，跑一跑。
+逐家會使提我的程式碼去測試一下，走一擺看覓。
 
-**注意：我的測試程式碼，並沒有處理輸入異常（exception）的情況（例如輸入空陣列之類的），處理各種輸入異常，大家可以自己去練練**。
+**注意：我的測試程式碼，並無處理輸入 exception 的情況（例如輸入 empty array 之類的），處理各種輸入 exception，逐家會當家己去練練**。
 
 
 # 總結
 
-大家可以發現，這個問題其實涉及很多知識點，而這些知識點其實我在文章裡都講過，而且是詳細地講過，如果大家能把這些知識點串起來，很容易解決心中的疑惑了。
+逐家會當發現，這个問題其實涉及真濟知識點，而遮的知識點其實我佇文章內底攏講過，而且是詳細咧講過，若是逐家會當共遮的知識點捒做伙，真容易解決心內的疑惑矣。
 
-但為什麼很多錄友都沒有想到這個程度呢。
+毋過是按怎真濟錄友攏無想著這个程度呢。
 
-這也是我反覆強調，**《程式碼隨想錄》上的題目和理論基礎，至少要詳細刷兩遍**。
+這也是我反覆強調，**《程式碼隨想錄》頂面的題目佮理論基礎，上少愛詳細刷兩擺**。
 
-**[知識星球](https://mp.weixin.qq.com/s/QVF6upVMSbgvZy8lHZS3CQ)**裡有的錄友已經開始刷第三遍：
+**[知識星球](https://mp.weixin.qq.com/s/QVF6upVMSbgvZy8lHZS3CQ)** 內底有的錄友已經開始刷第三擺：
 
 ![](../../pics/algo/20210727234031.png)
 
-只做過一遍，真的就是懂了一點皮毛，第二遍刷才真的對各個題目有較為深入的理解，也會明白我為什麼要這樣安排刷題的順序了。
+干焦做過一擺，真正就是捌了一點仔皮毛，第二擺刷才真正對逐个題目有較深入的理解，也會了解我是按怎欲按呢安排刷題的順序矣。
 
-**都是卡哥的良苦用心呀！**
+**攏是卡哥的良苦用心啊！**
 
 
 # 其他語言版本
@@ -219,18 +219,18 @@ int main() {
 
 ```Java
 public class Solution {
-    // 節點類別
+    // node 類別
     static class TreeNode {
-        // 節點值
+        // node value
         int val;
         
-        // 左節點
+        // 左 node
         TreeNode left;
 
-        // 右節點
+        // 右 node
         TreeNode right;
 
-        // 節點的建構子（預設左右節點都為 null）
+        // node 的 constructor（預設左右 node 攏是 null）
         public TreeNode(int x) {
             this.val = x;
             this.left = null;
@@ -239,15 +239,15 @@ public class Solution {
     }
     
     /**
-     * 根據陣列建構二元樹
-     * @param arr 樹的陣列表示
-     * @return 建構成功後樹的根節點
+     * 根據 array 建構 binary tree
+     * @param arr tree 的 array 表示
+     * @return 建構成功後 tree 的 root node
      */
     public TreeNode constructBinaryTree(final int[] arr) {
-        // 建構和原陣列相同的樹節點串列
+        // 建構佮原 array 仝款的 tree node list
         List<TreeNode> treeNodeList = arr.length > 0 ? new ArrayList<>(arr.length) : null;
         TreeNode root = null;
-        // 把輸入數值陣列，先轉化為二元樹節點串列
+        // 共輸入數值 array，先轉化做 binary tree node list
         for (int i = 0; i < arr.length; i++) {
             TreeNode node = null;
             if (arr[i] != -1) { // 用 -1 表示 null
@@ -258,18 +258,18 @@ public class Solution {
                 root = node;
             }
         }
-        // 遍歷一遍，根據規則左右孩子賦值就可以了
-        // 注意這裡 結束規則是 i * 2 + 1 < arr.length，避免空指標
-        // 為什麼結束規則不能是 i * 2 + 2 < arr.length 呢?
-        // 如果 i * 2 + 2 < arr.length 是終止條件
-        // 那麼 i * 2 + 1 這個符合條件的節點就被忽略掉了
-        // 例如 [2,7,9,-1,1,9,6,-1,-1,10] 這樣的一個二元樹，最後的 10 就會被忽略掉
+        // traverse 一擺，根據規則左右孩子 assignment 著會使矣
+        // 注意遮 結束規則是 i * 2 + 1 < arr.length，避免 null pointer
+        // 是按怎結束規則袂當是 i * 2 + 2 < arr.length 呢?
+        // 若是 i * 2 + 2 < arr.length 是 termination condition
+        // 按呢 i * 2 + 1 這个符合條件的 node 就去予忽略掉矣
+        // 例如 [2,7,9,-1,1,9,6,-1,-1,10] 按呢的一欉 binary tree，最後的 10 就會去予忽略掉
         for (int i = 0; i * 2 + 1 < arr.length; i++) {
             TreeNode node = treeNodeList.get(i);
             if (node != null) {
-                // 順序儲存轉 linked storage 關鍵邏輯
+                // sequential storage 轉 linked storage 關鍵 logic
                 node.left = treeNodeList.get(2 * i + 1);
-                // 再次判斷一下 不忽略任何一個節點
+                // 閣再判斷一下 無忽略任何一粒 node
                 if(i * 2 + 2 < arr.length)
                 node.right = treeNodeList.get(2 * i + 2);
             }
@@ -290,15 +290,15 @@ class TreeNode:
         self.right = right
 
 
-# 根據陣列建構二元樹
+# 根據 array 建構 binary tree
 
 def construct_binary_tree(nums: []) -> TreeNode:
     if not nums: 
         return None
-    # 用於存放建構好的節點
+    # 用來存放建構好的 node
     root = TreeNode(-1)
     Tree = []
-    # 將陣列元素全部轉化為樹節點
+    # 共 array element 全部轉化做 tree node
     for i in range(len(nums)):
         if nums[i]!= -1:
             node = TreeNode(nums[i])
@@ -317,7 +317,7 @@ def construct_binary_tree(nums: []) -> TreeNode:
 
 
 
-# 演算法：中序橫過二元樹
+# algorithm：inorder traversal binary tree
 
 class Solution:
     def __init__(self):
@@ -332,7 +332,7 @@ class Solution:
 
 
 
-# 驗證建立二元樹的有效性，二元排序樹的中序橫過應為順序排列
+# 驗證建立 binary tree 的有效性，binary sort tree 的 inorder traversal 應該愛照順序排列
 
 test_tree = [3, 1, 5, -1, 2, 4 ,6]
 root = construct_binary_tree(test_tree)
@@ -358,7 +358,7 @@ func constructBinaryTree(array []int) *TreeNode {
     var root *TreeNode
     nodes := make([]*TreeNode, len(array))
 
-    // 初始化二元樹節點
+    // initialization binary tree node
     for i := 0; i < len(nodes); i++ {
 	var node *TreeNode
 	if array[i] != -1 {
@@ -369,7 +369,7 @@ func constructBinaryTree(array []int) *TreeNode {
 	    root = node
 	}
     }
-    // 串聯節點
+    // 串聯 node
     for i := 0; i*2+2 < len(array); i++ {
         if nodes[i] != nil {
 	    nodes[i].Left = nodes[i*2+1]
@@ -397,11 +397,11 @@ func printBinaryTree(root *TreeNode, n int) {
 	        result = append(result, -1)
 	    }
         }
-	// 清除佇列中的本層節點，進入下一層遍歷
+	// 清除 queue 中的本層 node，進入後一層 traverse
 	queue = queue[len(queue):]
     }
     
-    // 參數 n 控制輸出值數量，否則二元樹最後一層葉節點的孩子節點也會被印出（但是這些孩子節點是不存在的）.
+    // parameter n 控制輸出 value 數量，無然 binary tree 最後一層 leaf node 的 child node 也會去予印出（毋過遮的 child node 是無存在的）.
     fmt.Println(result[:n])
 }
 

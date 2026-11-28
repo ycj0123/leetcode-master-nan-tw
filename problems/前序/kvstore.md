@@ -1,48 +1,48 @@
 
-# 手把手帶你實作儲存引擎（storage engine）
+# 手把手𤆬你實作 storage engine
 
 
-之前在 [刷題攻略登上榜首](https://mp.weixin.qq.com/s/wZRTrA9Rbvgq1yEkSw4vfQ)這篇文章中說過，Carl 不僅寫了刷題攻略，還寫了很多優秀的開放原始碼（open source）專案。
+進前佇 [刷題攻略登上榜首](https://mp.weixin.qq.com/s/wZRTrA9Rbvgq1yEkSw4vfQ) 這篇文章中講過，Carl 毋但寫了刷題攻略，猶寫了真濟優秀的 open source 專案。
 
-在知識星球裡也有很多夥伴問我關於專案的選擇，**相信如果是 C++ 後端（back end）開發路線的話，基本都會去做 WebServer 伺服器（server）**。
+佇知識星球內底也有真濟夥伴問我有關專案的選擇，**相信若是是 C++ back end 開發路線的話，基本攏會去做 WebServer server**。
 
-我在[知識星球](https://programmercarl.com/other/kstar.html)給夥伴答疑，包括看了這麼多履歷，**發現 WebServer 這個專案是真的多，有點太常見了**。
+我佇 [知識星球](https://programmercarl.com/other/kstar.html) 予夥伴答疑，包括看了遮濟履歷，**發現 WebServer 這个專案是真正濟，有淡薄仔傷常見矣**。
 
-所以今天我把自己曾經開發的 KV 儲存引擎給大家介紹一下，大家可以拿去當作自己的專案經驗。
+所以今仔日我共家己捌開發的 KV storage engine 共逐家介紹一下，逐家會當提去當做家己的專案經驗。
 
-**相信只要是做後端的同學應該都要熟悉 NoSQL 資料庫（database）Redis 吧，那麼應該知道 Redis 的儲存引擎是跨越列表（skip list）實作的**。
+**相信干焦是做 back end 的同學應該攏愛熟似 NoSQL database Redis 吧，按呢應該知影 Redis 的 storage engine 是 skip list 實作的**。
 
-現在很多雲端服務商提供的雲端資料庫，其底層都是用了 Facebook 開放原始碼的 RocksDB，而 RocksDB 的底層是 Google 開放原始碼的 LevelDB，**而 LevelDB 的核心實作也是跨越列表**。
+這馬真濟雲端服務商提供的雲端 database，伊的底層攏是用了 Facebook open source 的 RocksDB，而 RocksDB 的底層是 Google open source 的 LevelDB，**而 LevelDB 的核心實作也是 skip list**。
 
-所以大家應該知道跨越列表的應用有多麼廣泛了。
+所以逐家應該知影 skip list 的應用有偌爾仔廣泛矣。
 
-那麼為什麼這個專案非常適合大家用來做自己的專案經驗呢？
+按呢是按怎這个專案非常適合逐家用來做家己的專案經驗呢？
 
-如果你是後端開發的話，你在履歷上一定會寫熟悉或者了解 Redis 吧，那麼可以進一步介紹一下自己的專案用跨越列表實作了 Redis 核心引擎。
+若是你是 back end 開發的話，你佇履歷頂面一定會寫熟似抑是了解 Redis 吧，按呢會當進一步介紹一下家己的專案用 skip list 實作了 Redis 核心引擎。
 
-面試官一定會非常感興趣的，然後你就可以和面試官侃侃而談你是如何用跨越列表實作這個 KV 儲存引擎的。
+面試官一定會非常感興趣的，然後你就會當佮面試官侃侃而談你是按怎用 skip list 實作這个 KV storage engine 的。
 
-**瞬間格調就高了，有沒有！**
+**瞬間格調就懸矣，敢有！**
 
-我在 18 年的時候，用跨越列表實作了一個輕量級 KV 儲存引擎，程式碼也寫得非常規範，熟悉我的錄友應該知道，我的程式碼嚴格按照 Google C++ style 來的。
+我佇 18 年的時陣，用 skip list 實作了一个輕量級 KV storage engine，程式碼也寫了非常規範，熟似我的錄友應該知影，我的程式碼嚴格按照 Google C++ style 來的。
 
-因為當時我是想把這個專案國際化的，註解和 README 都是英文的，但最近我把這個專案又翻譯成中文了，方便大家理解。
+因為當時我是想欲共這个專案國際化的，comment 佮 README 攏是英文的，毋過最近我共這个專案閣翻譯做中文矣，方便逐家理解。
 
-給大家先隨意看一段程式碼，我在註解中其實就已經在講解跨越列表的執行原理了。程式碼使用了 C++ 模板（template）程式設計，這樣介面（interface）支援任意類型的資料（包括自己自訂的類別（class））
+予逐家先隨意看一段程式碼，我佇 comment 中其實就已經咧講解 skip list 的執行原理矣。程式碼使用了 C++ template 程式設計，按呢 interface 支援任意 type 的 data（包括家己自訂的 class）
 
 ![](../../pics/algo/20221104121454.png)
 
 專案網址：**https://github.com/youngyangyang04/Skiplist-CPP**
 
-這個專案中的程式碼品質是非常高的，無論是 C++ 特性的運用，還是程式碼風格都是絕對拿得出手的！
+這个專案中的程式碼品質是非常懸的，無論是 C++ 特性的運用，抑是程式碼風格攏是絕對提會出手的！
 
-好了，自誇完畢，然後給大家正式介紹一下這個專案
+好矣，自誇完畢，然後共逐家正式介紹一下這个專案
 
-## KV 儲存引擎
+## KV storage engine
 
-本專案就是基於跨越列表實作的輕量級鍵值（key-value）型儲存引擎，使用 C++ 實作。支援插入資料、刪除資料、查詢資料、資料展示、資料寫入磁碟、檔案載入資料，以及資料庫大小顯示。
+本專案就是根據 skip list 實作的輕量級 key-value 型 storage engine，使用 C++ 實作。支援插入 data、刪除 data、查詢 data、data 展示、data 寫入磁碟、檔案載入 data，以及 database 大細顯示。
 
-在隨機讀寫情況下，該專案每秒可處理寫入請求數（QPS）：24.39w，每秒可處理讀取請求數（QPS）：18.41w
+佇隨機讀寫情況下，該專案每秒可處理寫入請求數（QPS）：24.39w，每秒可處理讀取請求數（QPS）：18.41w
 
 ## 專案展示
 
@@ -50,37 +50,37 @@
 
 檔案功能：
 
-* `main.cpp` 包含 `skiplist.h` 使用跨越列表進行資料操作
-* `skiplist.h` 跨越列表核心實作
+* `main.cpp` 包含 `skiplist.h` 使用 skip list 進行 data 操作
+* `skiplist.h` skip list 核心實作
 * `README.md` 中文介紹
 * `README-en.md` 英文介紹
-* `bin` 產生可執行檔（executable file）目錄（directory）
-* `makefile` 編譯腳本（script）
-* `store` 資料寫入磁碟的檔案存放在這個資料夾
-* `stress_test_start.sh` 壓力測試（stress test）腳本
-* `LICENSE` 使用協定（protocol）
+* `bin` 產生 executable file directory
+* `makefile` compile script
+* `store` data 寫入磁碟的檔案存放佇這个 data 夾
+* `stress_test_start.sh` stress test script
+* `LICENSE` 使用 protocol
 
 
 ## 提供介面
 
-* `insertElement`（插入資料）
-* `deleteElement`（刪除資料）
-* `searchElement`（查詢資料）
-* `displayList`（展示已存資料）
-* `dumpFile`（資料寫入磁碟）
-* `loadFile`（檔案載入資料）
-* `size`（回傳資料規模）
+* `insertElement`（插入 data）
+* `deleteElement`（刪除 data）
+* `searchElement`（查詢 data）
+* `displayList`（展示已存 data）
+* `dumpFile`（data 寫入磁碟）
+* `loadFile`（檔案載入 data）
+* `size`（return data 規模）
 
-## 儲存引擎資料表現
+## storage engine data 表現
 
 ### 插入操作
 
-跨越列表樹高：18
+skip list 樹懸：18
 
-採用隨機插入資料測試：
+採用隨機插入 data 測試：
 
 
-|插入資料規模（萬筆） |耗時（秒） |
+|插入 data 規模（萬筆） |耗時（秒） |
 |---|---|
 |10 |0.316763 |
 |50 |1.86778 |
@@ -89,9 +89,9 @@
 
 每秒可處理寫入請求數（QPS）：24.39w
 
-### 取資料操作
+### 取 data 操作
 
-|取資料規模（萬筆） |耗時（秒） |
+|取 data 規模（萬筆） |耗時（秒） |
 |---|---|
 |10|0.47148 |10|
 |50|2.56373 |50|
@@ -106,13 +106,13 @@ make            // complie demo main.cpp
 ./bin/main      // run
 ```
 
-執行螢幕截圖：（其中展示了插入資料，刪除資料，展示資料等等功能）
+執行螢幕截圖：（其中展示了插入 data，刪除 data，展示 data 等等功能）
 
 ![](../../pics/algo/20221104121525.png)
 
-如果想自己寫程式使用這個 KV 儲存引擎，只需要在你的 CPP 檔案中 `#include "skiplist.h"` 就可以了。
+若是想欲家己寫程式使用這个 KV storage engine，干焦需要佇你的 CPP 檔案中 `#include "skiplist.h"` 著會使矣。
 
-可以執行如下腳本測試 KV 儲存引擎的效能（當然你可以根據自己的需求進行修改）
+會當執行像下跤按呢 script 測試 KV storage engine 的效能（當然你會當根據家己的需求進行修改）
 
 ```
 sh stress_test_start.sh
@@ -120,5 +120,4 @@ sh stress_test_start.sh
 
 專案網址：**https://github.com/youngyangyang04/Skiplist-CPP**
 
-**大家免費使用的同時，別忘了給個 star、fork，支持一下！** 錄友如果最後拿到 offer 了，也別忘了和我報個喜喔。
-
+**逐家免費使用的同時，莫袂記得予个 star、fork，支持一下！** 錄友若是最後提著 offer 矣，也莫袂記得佮我報个喜喔。

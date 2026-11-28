@@ -1,59 +1,59 @@
 
 # 一文手把手教你搭建 Git 私服
 
-## 為什麼要搭建 Git 私服
+## 為啥物欲搭建 Git 私服
 
-很多同學都問文章、文件、資料怎麼備份啊，自己電腦和公司電腦怎麼隨時同步資料啊等等，這裡呢我寫一個搭建自己的 Git 私服的詳細教學
+真濟同學攏問文章、文件、data 按怎備份啊，家己 computer 佮公司 computer 按怎隨時同步 data 啊等等，遮爾我寫一个搭建家己的 Git 私服的詳細教學
 
-為什麼要搭建一個 Git 私服呢，而不是用 GitHub 免費的私有儲存庫（repository），有以下幾點：
-* GitHub 私有儲存庫真的慢，檔案一旦多了，或者有圖片檔案，git pull 的時候半天拉不下來
-* 自己的文件難免有自己個人資訊，放在 GitHub 心裡也是擔心的
-* 想建幾個庫就建幾個，想幾個人合作開發都可以，不香嗎？
+為啥物欲搭建一个 Git 私服呢，而毋是用 GitHub 免費的私有 repository，有以下幾點：
+* GitHub 私有 repository 真正慢，檔案一旦濟矣，抑是有圖片檔案，git pull 的時陣半天搝袂落來
+* 家己的文件難免有家己個人資訊，囥佇 GitHub 心內嘛是煩惱的
+* 想欲建幾个庫就建幾个，想欲幾个人合作開發攏會使，毋香--無？
 
-**網上可以搜到很多 Git 搭建教學，但是說得模稜兩可**，而且有的直接是在本機搭建 Git 服務，既然是備份，搭建在本機哪有備份的意義，一定要有一個遠端伺服器（server），而且自己的電腦和公司的電腦還要能同步自己的文章、文件和資料等等。
+**網上會當搜著真濟 Git 搭建教學，毋過講甲模稜兩可**，而且有的直接是佇本機搭建 Git 服務，既然是備份，搭建佇本機佗有備份的意義，一定愛有一个遠端 server，而且家己的 computer 佮公司的 computer 猶愛會當同步家己的文章、文件佮 data 等等。
 
 
-適合人群：想透過 Git 私服來備份自己的文章、Markdown，並做版本管理的同學
-最後，寫好每篇 Chat 是對我的責任，也是對你的尊重。謝謝大家～
+適合人群：想欲透過 Git 私服來備份家己的文章、Markdown，並做版本管理的同學
+最後，寫好逐篇 Chat 是對我的責任，嘛是對你的尊重。多謝逐家～
 
-正文如下：
+正文像下跤按呢：
 
 -----------------------------
 
-## 如何找到可以外網存取的伺服器
+## 如何揣著會當外網存取的 server
 
-有的同學問了，自己的電腦就不能作為伺服器嗎？
+有的同學問矣，家己的 computer 就袂當作為 server--無？
 
-這裡要說一下，安裝家庭頻寬（bandwidth），電信業者預設（default）是不會給我們獨立分配公網 IP 的
+遮欲講一下，安裝家庭 bandwidth，電信業者 default 是袂予咱獨立分配公網 IP 的
 
-一般情況下是一片區域共用一個公網 IP 池，所以外網是不能存取到在家裡我們使用的電腦的
+一般情況下是一片區域共用一个公網 IP 池，所以外網是袂當存取著佇厝內咱使用的 computer 的
 
-除非我們自己去做映射（mapping），這其實非常麻煩而且公網 IP 池是不斷變化的
+除非咱家己去做 mapping，這其實非常麻煩而且公網 IP 池是不斷變化的
 
-辛辛苦苦做了映射，電信業者把 IP 一換，我們的努力就白費了
+辛辛苦苦做了 mapping，電信業者共 IP 一換，咱的努力就白費矣
 
-那我們如何才能找到一個外網可以存取的伺服器呢，此時雲端運算（cloud computing）拯救了我們。
+按呢咱欲按怎才會當揣著一个外網會當存取的 server 呢，這時陣 cloud computing 拯救了咱。
 
-推薦大家選一家雲端廠商（阿里雲、騰訊雲、百度雲都可以）在上面買一台雲端伺服器
+推薦逐家選一家雲端廠商（阿里雲、騰訊雲、百度雲攏會使）佇頂懸買一台雲端 server
 
-* [阿里雲活動期間伺服器購買](https://www.aliyun.com/minisite/goods?taskCode=shareNew2205&recordId=3641992&userCode=roof0wob)
-* [騰訊雲活動期間伺服器購買](https://curl.qcloud.com/EiaMXllu)
+* [阿里雲活動期間 server 購買](https://www.aliyun.com/minisite/goods?taskCode=shareNew2205&recordId=3641992&userCode=roof0wob)
+* [騰訊雲活動期間 server 購買](https://curl.qcloud.com/EiaMXllu)
 
-雲端廠商經常做活動，如果從來沒有買過雲端伺服器的帳號更便宜，低配一年一百塊左右的樣子，強烈推薦一次買個三年。
+雲端廠商定定做活動，若是從來無買過雲端 server 的帳號閣較俗，低配一年一百箍左右的款，強烈推薦一擺買个三年。
 
-買雲端伺服器的時候推薦直接安裝 CentOS 系統。
+買雲端 server 的時陣推薦直接安裝 CentOS 系統。
 
-這裡要說一下，有了自己的雲端伺服器之後，不僅僅可以用來做 Git 私服
+遮欲講一下，有了家己的雲端 server 了後，毋但會當用來做 Git 私服
 
-**同時還可以做網站、做程式後台、跑程式、做測試**（這樣我們自己的電腦就不會因為各種搭建環境、下載各種套件（package）而搞得亂七八糟），等等等。
+**仝時猶會當做網站、做程式後台、走程式、做測試**（按呢咱家己的 computer 就袂因為各種搭建環境、package 而舞甲亂七八糟），等等等。
 
-有自己雲端伺服器和一個公網 IP 真的是一件非常非常幸福的事情，能體驗到自己的服務隨時可以部署上去提供給所有人使用的喜悅。
+有家己雲端 server 佮一个公網 IP 真正是一件非常非常幸福的代誌，會當體驗著家己的服務隨時會當部署起去提供予所有人使用的歡喜。
 
-外網可以存取的伺服器解決了，接下來就要部署 Git 服務了
+外網會當存取的 server 解決矣，紲落來就欲部署 Git 服務矣
 
-本文將採用 CentOS 系統來部署 Git 私服
+本文會採用 CentOS 系統來部署 Git 私服
 
-## 伺服器端安裝 Git
+## server 端安裝 Git
 
 切換至 root 帳號
 
@@ -61,7 +61,7 @@
 su root
 ```
 
-看一下伺服器有沒有安裝 Git，如果出現下面資訊就說明是有 Git 的
+看覓 server 敢有安裝 Git，若是出現下面資訊就說明是有 Git 的
 ```
 [root@instance-5fcyjde7 ~]# git
 usage: git [--version] [--help] [-c name=value]
@@ -98,76 +98,76 @@ concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
 ```
 
-如果沒有 Git，就安裝一下，yum 安裝的版本預設是 `1.8.3.1`
+若是無 Git，就安裝一下，yum 安裝的版本預設是 `1.8.3.1`
 
 ```
 yum install git
 ```
 
-安裝成功之後，看一下自己安裝的版本
+安裝成功了後，看覓家己安裝的版本
 
 ```
 git --version
 ```
 
-## 伺服器端設定 Git 帳號
+## server 端設定 Git 帳號
 
-建立一個 git 的 Linux 帳號，這個帳號只做 Git 私服的操作，也是為了安全起見
+建立一个 git 的 Linux 帳號，這个帳號干焦做 Git 私服的操作，嘛是為了安全起見
 
-如果不新建一個 Linux 帳號，在自己常用的 Linux 帳號下建立的話，哪天手抖來一個 `rm -rf *` 操作，資料可全沒了
+若是無新建一个 Linux 帳號，佇家己常用的 Linux 帳號下底建立的話，佗一日手掣來一个 `rm -rf *` 操作，data 可攏無去矣
 
-**這裡 Linux git 帳號的密碼設定得盡量複雜一些，我這裡為了演示，就設定成為 'gitpassword'**
+**遮 Linux git 帳號的密碼設定甲盡量複雜一寡，我遮為了演示，就設定成做 'gitpassword'**
 ```
 adduser git
 passwd gitpassword
 ```
 
-然後就要切換成 git 帳號，進行後面的操作了
+然後就欲切換成 git 帳號，進行後壁的操作矣
 ```
 [root@instance-5fcyjde7 ~]# su - git
 ```
 
-看一下自己所在的目錄（directory），是不是在 git 目錄下面
+看覓家己所在的 directory，敢是佇 git directory 下面
 
 ```
 [git@instance-5fcyjde7 ~]$ pwd
 /home/git
 ```
 
-## 伺服器端金鑰管理
+## server 端金鑰管理
 
-建立 `.ssh` 目錄，如果 `.ssh` 已經存在了，可以忽略這一項
+建立 `.ssh` directory，若是 `.ssh` 已經存在矣，會當忽略這一項
 
-為什麼要組態（configuration）SSH 公鑰（public key）呢，同學們記不記得我們使用 GitHub 上傳程式碼的時候也要把自己的公鑰組態上傳到 GitHub 上
+為啥物欲 configuration SSH public key 呢，同學們記會記得咱使用 GitHub ap-lóo 程式碼的時陣嘛愛共家己的 public key configuration ap-lóo 到 GitHub 頂懸
 
-這也是方便每次操作 Git 儲存庫的時候不用再去輸入密碼
+這馬是方便逐擺操作 Git repository 的時陣毋免閣去輸入密碼
 
 ```
 cd ~/
 mkdir .ssh
 ```
 
-進入 `.ssh` 資料夾下，建立一個 `authorized_keys` 檔案，這個檔案後面就是要放我們客戶端（client）的公鑰
+進入 `.ssh` folder 下面，建立一个 `authorized_keys` 檔案，這是 client 的 public key
 
 ```
 cd ~/.ssh
 touch authorized_keys
 ```
 
-別忘了給 `authorized_keys` 設定權限，很多同學發現自己不能免密碼登入，都是因為忘記了給 `authorized_keys` 設定權限
+毋通袂記予 `authorized_keys` 設定權限，真濟同學發現家己袂當免密碼登入，攏是因為袂記了予 `authorized_keys` 設定權限
 
 ```
 chmod 700 /home/git/.ssh
 chmod 600 /home/git/.ssh/authorized_keys
 ```
 
-接下來我們要把客戶端的公鑰放在 Git 伺服器上，我們再回到客戶端，建立一個公鑰
+紲落來咱欲共客戶端的 public key 囥佇 Git server 頂懸，咱閣轉去客戶端，建立一个 public key
 
-在我們自己的電腦上，有公鑰和私鑰（private key），兩個檔案分別是：`id_rsa` 和 `id_rsa.pub`
+佇咱家己的 computer 頂懸，有 public key 佮 private key，兩个檔案分別是：`id_rsa` 佮 `id_rsa.pub`
 
-如果是 `Windows` 系統，公鑰私鑰的目錄在 `C:\Users\使用者名稱\.ssh` 下
+若是 `Windows` 系統，public key private key 的 directory 佇 `C:\Users\使用者名稱\.ssh` 下底
 
-如果是 Mac 或者 Linux，公鑰和私鑰的目錄在這裡 `cd ~/.ssh/`，如果發現自己的電腦上沒有公鑰私鑰，那就自己建立一個
+若是 Mac 抑是 Linux，public key 佮 private key 的 directory 佇遮 `cd ~/.ssh/`，若是發現家己的 computer 頂懸無 public key private key，按呢就家己建立一个
 
 建立金鑰的命令
 
@@ -175,99 +175,99 @@ chmod 600 /home/git/.ssh/authorized_keys
 ssh-keygen -t rsa
 ```
 
-建立金鑰的過程中，一路按 Enter 鍵就可以了。不需要填任何東西
+建立金鑰的過程中，一路揤 Enter 鍵就好矣。無需要填任何物件
 
-把公鑰複製到 Git 伺服器上，將我們剛剛產生的 `id_rsa.pub`，複製到 Git 伺服器的 `/home/git/.ssh/` 目錄
+共 public key 複製到 Git server 頂懸，共咱拄仔產生的 `id_rsa.pub`，複製到 Git server 的 `/home/git/.ssh/` directory
 
-在 Git 伺服器上，將公鑰新增到 `authorized_keys` 檔案中
+佇 Git server 頂懸，共 public key 新增到 `authorized_keys` 檔案內底
 
 ```
 cd /home/git/.ssh/
 cat id_rsa.pub >> authorized_keys
 ```
 
-如何看我們組態的金鑰是否成功呢，在客戶端直接登入 Git 伺服器，看看是否是免密碼登入
+按怎看咱 configuration 的金鑰敢有成功呢，佇客戶端直接登入 Git server，看覓敢是免密碼登入
 ```
-ssh git@git伺服器ip
+ssh git@git serverip
 ```
 
-例如：
+譬如：
 
 ```
 ssh git@127.0.0.1
 ```
 
-如果可以免密碼登入，那就說明伺服器端金鑰組態成功了
+若是會當免密碼登入，按呢就說明 server 端金鑰 configuration 成功矣
 
-## 伺服器端部署 Git 儲存庫
+## server 端部署 Git repository
 
-我們再登入到 Git 伺服器端，切換成 git 帳號
+咱閣登入到 Git server 端，切換成 git 帳號
 
-如果是 root 帳號切換成 git 帳號
+若是 root 帳號切換成 git 帳號
 ```
 su - git
 ```
 
-如果是其他帳號切換為 git 帳號
+若是其他帳號切換做 git 帳號
 ```
 sudo su - git
 ```
 
-進入 git 目錄下
+進入 git directory 下底
 ```
 cd ~/git
 ```
 
-建立我們的第一個 Git 私服的儲存庫，我們叫它為 world 儲存庫
+建立咱的第一个 Git 私服的 repository，咱叫伊做 world repository
 
-那麼首先建立一個資料夾名為：`world.git`，然後進入這個目錄
+按呢首先建立一个 folder 名做：`world.git`，然後進入這个 directory
 
-有同學問，為什麼資料夾名字後面要放 `.git`，其實不這樣命名也是可以的
+有同學問，為啥物 folder 名稱後壁欲囥 `.git`，其實無按呢命名嘛是會使的
 
-但是細心的同學可能注意到，我們平時在 GitHub 上 `git clone` 其他人的儲存庫的時候，儲存庫名字後面都是加上 `.git` 的
+毋過細心的同學可能注意著，咱平時佇 GitHub 頂懸 `git clone` 其他人的 repository 的時陣，repository 名稱後壁攏是加上 `.git` 的
 
-例如下面這個例子，其實就是 GitHub 對儲存庫名稱的一個命名規則，所以我們也遵守 GitHub 的命名規則。
+譬像下跤按呢面這个例子，其實就是 GitHub 對 repository 名稱的一个命名規則，所以咱嘛遵守 GitHub 的命名規則。
 
 ```
 git clone https://github.com/youngyangyang04/NoSQLAttack.git
 ```
 
-所以我們的操作是
+所以咱的操作是
 ```
 [git@localhost git]# mkdir world.git
 [git@localhost git]# cd world.git
 ```
 
-初始化（initialization）我們的 `world` 儲存庫
+initialization 咱的 `world` repository
 
 ```
 git init --bare
 
 ```
 
-**如果我們想建立多個儲存庫，就在這裡建立多個資料夾並初始化就可以了，和 world 儲存庫的操作過程是一模一樣的**
+**若是咱想欲建立濟个 repository，就佇遮建立濟个 folder 並做 initialization 就好矣，佮 world repository 的操作過程是一模一樣的**
 
-現在我們服務端的 Git 儲存庫就部署完了，接下來就看看客戶端如何使用這個儲存庫呢
+這馬咱服務端的 Git repository 就部署好矣，紲落來就看覓客戶端欲按怎使用這个 repository 呢
 
-## 客戶端連接遠端儲存庫
+## 客戶端連接遠端 repository
 
-我們在自己的電腦上建立一個資料夾，也叫做 `world` 吧
+咱佇家己的 computer 頂懸建立一个 folder，嘛叫做 `world` 吧
 
-其實這裡命名是隨意的，但是我們為了和 Git 服務端的儲存庫名稱保持同步。這樣更直觀我們操作的是哪一個儲存庫。
+其實遮命名是隨意的，毋過咱為了佮 Git 服務端的 repository 名稱保持同步。按呢閣較直觀咱操作的是佗一个 repository。
 
 ```
 mkdir world
 cd world
 ```
 
-進入 world 資料夾，並初始化操作
+進入 world folder，並做 initialization 操作
 
 ```
 cd world
 git init
 ```
 
-在 world 目錄上建立一個測試檔案，並且將其新增到 Git 版本管理中
+佇 world directory 頂懸建立一个測試檔案，並且共伊新增到 Git 版本管理內底
 
 ```
 touch test
@@ -275,38 +275,37 @@ git add test
 git commit -m "add test file"
 ```
 
-將此儲存庫和遠端儲存庫同步
+共此 repository 佮遠端 repository 同步
 
 ```
-git remote add origin git@git伺服器端的ip:world.git
+git remote add origin git@git server端的ip:world.git
 git push -u origin master
 ```
 
-此時這個 test 測試檔案就已經提交到我們的 Git 遠端私服上了
+這時陣這个 test 測試檔案就已經提交到咱的 Git 遠端私服頂懸矣
 
 ## Git 私服安全問題
 
-這裡有兩點安全問題
+遮有兩點安全問題
 
-### Linux git 的密碼不要洩漏出去
+### Linux git 的密碼毋通洩漏出去
 
-否則，別人可以透過 `ssh git@git伺服器IP` 來登入到你的 Git 私服伺服器上
+無，別人會當透過 `ssh git@git serverIP` 來登入到你的 Git 私服 server 頂懸
 
-當然了，這裡同學們如果買的是雲端廠商的雲端伺服器的話
+當然矣，遮同學們若是買的是雲端廠商的雲端 server 的話
 
-如果有人惡意想透過嘗試不同密碼連接的方式來連接你的伺服器，重試三次以上
+若是有人惡意想欲透過嘗試無仝密碼連接的方式來連接你的 server，重試三擺以上
 
-這個客戶端的 IP 就會被封鎖掉，同時郵件通知我們這個 IP 來自哪裡
+這个客戶端的 IP 就會予封鎖掉，仝時郵件通知咱這个 IP 對佗位來
 
-所以大可放心，密碼只要我們不洩漏出去，基本上不會有人能透過不斷嘗試密碼的方式來登上我們的 Git 私服伺服器
+所以大可放心，密碼只要咱無洩漏出去，基本上袂有人會當透過不斷嘗試密碼的方式來登上咱的 Git 私服 server
 
-### 私鑰檔案 `id_rsa` 不要給別人
+### private key 檔案 `id_rsa` 毋通予別人
 
-如果有人得到了這個私鑰，就可以免密碼登入我們的 Git 私服上了，我相信大家也不至於把自己的私鑰主動給別人吧
+若是有人得著了這个 private key，就會當免密碼登入咱的 Git 私服頂懸矣，我相信逐家嘛袂講共家己的 private key 主動予別人吧
 
 ## 總結
 
-這裡就是整個 Git 私服搭建的全過程，安全問題我也給大家列舉出來了，接下來好好享受自己的 Git 私服吧
+遮就是規个 Git 私服搭建的全過程，安全問題我嘛予逐家 enumeration 出來矣，紲落來好好享受家己的 Git 私服吧
 
 **enjoy!**
-

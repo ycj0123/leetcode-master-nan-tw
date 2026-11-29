@@ -1,5 +1,5 @@
 
-# programming language 基礎課
+# Programming language 基礎課
 
 「程式碼隨想錄」的內容是完全免費的。
 

@@ -7,7 +7,7 @@
 
 影片全部免費開放在 [B 站：程式碼隨想錄](https://www.bilibili.com/video/BV1fA4y1o715)
 
-directory 就佇影片播放器的正爿，完全按照程式碼隨想錄的順序講解，搭配《程式碼隨想錄》抑是程式碼隨想錄網站做伙學習，效果閣較好！
+Directory 就佇影片播放器的正爿，完全按照程式碼隨想錄的順序講解，搭配《程式碼隨想錄》抑是程式碼隨想錄網站做伙學習，效果閣較好！
 
 <div align="center"><img src='../../pics/algo/20230303172430.png' width=500 alt=''> </img></div>
 
@@ -75,7 +75,7 @@ directory 就佇影片播放器的正爿，完全按照程式碼隨想錄的順�
 
 真濟人看著攝影機就會緊張，無提示詞就毋知影家己下一句該講啥物矣，瞬間就會：我是誰，我佇佗，我佇做啥物？
 
-## algorithm 公開課品質如何
+## Algorithm 公開課品質如何
 
 目前中國 algorithm 影片的講解風格，一般是螢幕錄影佇 LeetCode 寫程式碼抑是 PPT 簡報。按呢其實錄製影片難度低真濟。
 
@@ -156,6 +156,6 @@ directory 就佇影片播放器的正爿，完全按照程式碼隨想錄的順�
 
 目前《程式碼隨想錄》頂懸的 algorithm 講解影片總算更新完矣，後壁就有夠額的精力去更新 graph theory、sorting、進階 data structure 矣。
 
-algorithm 公開課全部發佈在 B 站頂懸，連結直達：[《程式碼隨想錄》algorithm 公開課](https://www.bilibili.com/video/BV1fA4y1o715)
+Algorithm 公開課全部發佈在 B 站頂懸，連結直達：[《程式碼隨想錄》algorithm 公開課](https://www.bilibili.com/video/BV1fA4y1o715)
 
 最後，**認準程式碼隨想錄，學習 algorithm 袂迷路**。加油💪🏻

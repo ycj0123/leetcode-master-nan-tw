@@ -121,7 +121,7 @@
 例如：
 
 * 佇 binary tree 專題中，總結 recursion「三部曲」來幫助讀者掌握 binary tree 中各種 traversal 方式的寫法。
-* backtracking algorithm 中的 backtracking「三部曲」會當幫助讀者理解 backtracking algorithm 晦澀難懂的過程。
+* Backtracking algorithm 中的 backtracking「三部曲」會當幫助讀者理解 backtracking algorithm 晦澀難懂的過程。
 * DP 中的動規「五部曲」會當幫助讀者佇一套思考框架下底去解決 DP 題目。
 
 閣來講一講 DP，佇 programmer 面試中，DP 是公認上僫掌握的 algorithm，也是出現頻率上懸的 algorithm。
@@ -139,7 +139,7 @@
 <div align="center"><img src='../../pics/algo/20211213180559.png' width=500 alt=''> </img></div>
 
 
-## directory
+## Directory
 
 <div align="center"><img src='../../pics/algo/20211211092942.png' width=500 alt=''> </img></div>
 
@@ -161,7 +161,7 @@
 
 哈工大計算機王院長，百度傑出架構師猛哥，騰訊專家工程師強哥，王道論壇創辦人風華哥，**in 是佇我學習工課的無仝階段內底對我影響誠大的頂級大神**。
 
-in 的學習方法、做代誌風格，攏是值得逐位技術人學習的。同時 in 也是逐位技術人的榜樣。
+In 的學習方法、做代誌風格，攏是值得逐位技術人學習的。同時 in 也是逐位技術人的榜樣。
 
 特別感謝大神 in 會當佇百忙之中閱讀這本冊的書稿，並為這本冊寫評語。
 

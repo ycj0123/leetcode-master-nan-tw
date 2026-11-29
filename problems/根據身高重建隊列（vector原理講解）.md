@@ -5,7 +5,7 @@
 
 
 
-# greedy algorithm：根據身高重建 queue（續集）
+# Greedy algorithm：根據身高重建 queue（續集）
 
 佇講解[greedy algorithm：根據身高重建 queue](./0406.根據身高重建隊列.md)內底，咱提著了使用 vector（C++ 內底的 dynamic array）來進行 insert 操作是費時的。
 
@@ -74,7 +74,7 @@ public:
 
 對 dynamic array 來講，就是會當毋免關心初始時陣的大細，會當隨意往內底囥 data，按呢耗時的原因就佇 dynamic array 的底層實作。
 
-dynamic array 為啥物會當無受初始大細的限制，會當隨意 push_back data 呢？
+Dynamic array 為啥物會當無受初始大細的限制，會當隨意 push_back data 呢？
 
 **首先 vector 的底層實作嘛是普通 array**。
 

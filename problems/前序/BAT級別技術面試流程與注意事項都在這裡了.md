@@ -85,9 +85,9 @@ LeetCode 是專門針對 algorithm 練習的題庫，LeetCode 這馬也推出了
 
 綜合技術面試一般對像下跤按呢三點考察逐家。
 
-### programming language
+### Programming language
 
-programming language，遮是面試官 **考察 programming language 掌握程度**，若是是 C++ 的話，會問 STL、inheritance、polymorphism、指標等等，遮猶會使問真濟問題。
+Programming language，遮是面試官 **考察 programming language 掌握程度**，若是是 C++ 的話，會問 STL、inheritance、polymorphism、指標等等，遮猶會使問真濟問題。
 
 ### 計算機基礎知識
 

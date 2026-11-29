@@ -23,7 +23,7 @@ LeetCode 已經共劍指 Offer 題目下架，所以我佇 KamaCoder 頂面共�
 
 例輸出：anumberbnumbercnumber 
 
-data 範圍：1 <= s.length < 10000。
+Data 範圍：1 <= s.length < 10000。
 
 ## 想法
 
@@ -91,8 +91,8 @@ int main() {
 
 ```
 
-* time complexity：O(n)
-* space complexity：O(1)
+* Time complexity：O(n)
+* Space complexity：O(1)
 
 這陣算上本題，咱已經做了七道雙指標相關的題目矣，分別是：
 
@@ -147,7 +147,7 @@ for (int i = 0; i < a.size(); i++) {
 
 
 
-### python：
+### Python：
 
 ### JavaScript:
 

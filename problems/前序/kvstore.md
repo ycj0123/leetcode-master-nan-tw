@@ -71,11 +71,11 @@
 * `loadFile`（檔案載入 data）
 * `size`（return data 規模）
 
-## storage engine data 表現
+## Storage engine data 表現
 
 ### 插入操作
 
-skip list 樹懸：18
+Skip list 樹懸：18
 
 採用隨機插入 data 測試：
 

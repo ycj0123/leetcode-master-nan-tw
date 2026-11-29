@@ -82,7 +82,7 @@ sh install.sh
 * CPP、PHP、Java 程式碼補全，若是需要其他語言補全，會使自行 configuration keyword list 佇 `PowerVim/.vim/dictionary` directory 下
 * 顯示檔案 function variable list
 * MiniBuf 顯示拍開過的檔案
-* syntax highlighting 支援 C++ (including C++11)、Go、Java、PHP、HTML、JSON 佮 Markdown
+* Syntax highlighting 支援 C++ (including C++11)、Go、Java、PHP、HTML、JSON 佮 Markdown
 * 顯示 Git 狀態，佮主幹抑是 branch 的添加修改刪除的情況
 * 顯示專案檔案 directory，方便緊速拍開
 * 緊速 comment，使用 `gcc` comment 當前行，`gc` comment 選中的區塊

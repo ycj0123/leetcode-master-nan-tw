@@ -1,11 +1,11 @@
 
 
 
-# graph theory 為啥物統一使用 ACM 模式
+# Graph theory 為啥物統一使用 ACM 模式
 
 程式碼隨想錄 graph theory 章節予逐家統一換成 ACM 輸入輸出模式。
 
-graph theory 是佇筆試猶有面試內底，通常攏是以 ACM 模式來考察逐家，而逐家習慣佇 LeetCode 練習題目（核心程式碼模式），核心程式碼模式對 graph 的儲存佮輸出攏藏起來矣。
+Graph theory 是佇筆試猶有面試內底，通常攏是以 ACM 模式來考察逐家，而逐家習慣佇 LeetCode 練習題目（核心程式碼模式），核心程式碼模式對 graph 的儲存佮輸出攏藏起來矣。
 
 而 graph theory 題目的輸入輸出相對其他 type 題目來講是最難處理的。
 
@@ -13,7 +13,7 @@ ACM 模式是最考驗候選人對程式碼細節把控程度的，graph 的構�
 
 ### 輸入的細節
 
-graph theory 的輸入難佇 graph 的儲存結構，**若是無練習過 adjacency list 佮 adjacency matrix，真濟錄友是寫袂出來的**。
+Graph theory 的輸入難佇 graph 的儲存結構，**若是無練習過 adjacency list 佮 adjacency matrix，真濟錄友是寫袂出來的**。
 
 而 LeetCode 頂面是直接給好現成的 data 結構，會當直接用，所以練習袂著 graph 的輸入，嘛練習袂著 adjacency list 佮 adjacency matrix。
 

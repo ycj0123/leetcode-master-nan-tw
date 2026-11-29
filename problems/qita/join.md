@@ -7,7 +7,7 @@
 * 合併無規範
   * 提交訊息無規範
   * Markdown 程式碼格式
-  * pull request 內底的 commit 數量
+  * Pull request 內底的 commit 數量
   * 程式碼 comment
   * 說明具體是佗一種方法
   * 程式碼規範
@@ -61,9 +61,9 @@
 
 逐家提交程式碼的時陣有兩个所在需要寫備註，一个是 commit，一个是 pull request，pull request 包含濟个 commit。
 
-commit 講清楚本檔案濟了佗一寡修改，而 pull request 則是對本擺合併的所有 commit 做一个總結性描述。
+Commit 講清楚本檔案濟了佗一寡修改，而 pull request 則是對本擺合併的所有 commit 做一个總結性描述。
 
-commit 備註，舉例：新增 Rust python3，按呢 commit 備註就是：新增 0001 兩數之和 Rust python3 版本
+Commit 備註，舉例：新增 Rust python3，按呢 commit 備註就是：新增 0001 兩數之和 Rust python3 版本
 
 而 pull request 若是干焦有一个 commit，按呢嘛就仝款是：新增 0001 兩數之和 Rust python3 版本
 
@@ -94,7 +94,7 @@ C++ 程式碼
 
 <div align="center"><img src='../../pics/algo/2021051214212374.png' width=500 alt=''></img></div>
 
-提交 python 程式碼的話，愛註明好是 python2 抑是 python3
+提交 Python 程式碼的話，愛註明好是 python2 抑是 python3
 
 譬如按呢：
 
@@ -102,11 +102,11 @@ C++ 程式碼
 
 當然 python2 的話，干焦按呢寫就行
 
-\`\`\`python
-python 程式碼
+\`\`\`Python
+Python 程式碼
 \`\`\`
 
-### pull request 內底的 commit 數量
+### Pull request 內底的 commit 數量
 
 
 有的錄友是一个 pull request 內底有真濟 commit（一个 commit 是一道題目的程式碼）。
@@ -222,14 +222,14 @@ Go 語言程式碼
 
 * 程式碼執行無誤
 * 寫甲夠無夠簡潔
-* comment 清無清楚
+* Comment 清無清楚
 * 備註規無規範
 
 這馬是培養逐家以後協同工課的一種能力。
 
-## optimization
+## Optimization
 
-目前 leetcode-master 內底大部分題解已經補充了其他語言，毋過若是你發現了會當 optimization 的所在，猶原會當提交 PR 來 optimization。
+目前 LeetCode-master 內底大部分題解已經補充了其他語言，毋過若是你發現了會當 optimization 的所在，猶原會當提交 PR 來 optimization。
 
 甚至發現佗位有語病，嘛歡迎提交 PR 來修改，譬像下跤按呢面：就是共「下表」更正做「subscript」
 
@@ -241,7 +241,7 @@ Go 語言程式碼
 
 ## 特別注意
 
-git add 進前，愛 git diff 查看一下，本擺提交所修改的程式碼敢是家己修改的，敢有誤刪，抑是誤加了檔案。
+Git add 進前，愛 git diff 查看一下，本擺提交所修改的程式碼敢是家己修改的，敢有誤刪，抑是誤加了檔案。
 
 提交程式碼，莫使用 git push -f 這款命令，愛夠額了解 -f 意味著啥物。
 

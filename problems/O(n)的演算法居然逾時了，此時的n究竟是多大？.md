@@ -9,9 +9,9 @@
 
 寡同學可能對 computer 運行的速度猶無概念，就是感覺 computer 運行速度應該會真緊，按呢佇 LeetCode 頂面做 algorithm 題目的時陣為啥物會 time out 呢？
 
-computer 究竟 1s 會當執行偌濟擺操作呢？紲落來探討一下這个問題。
+Computer 究竟 1s 會當執行偌濟擺操作呢？紲落來探討一下這个問題。
 
-## time out 是按怎一回事
+## Time out 是按怎一回事
 
 ![程序 time out](../pics/algo/20200729112716117.png)
 
@@ -25,7 +25,7 @@ computer 究竟 1s 會當執行偌濟擺操作呢？紲落來探討一下這个�
 
 ## 對硬體 configuration 看 computer 的效能
 
-computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro 為例，CPU configuration：2.7 GHz Dual-Core Intel Core i5。
+Computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro 為例，CPU configuration：2.7 GHz Dual-Core Intel Core i5。
 
 也就是 2.7 GHz 雙核 i5 處理器，GHz 是指啥物呢，1Hz = 1/s，1Hz 是 CPU 的一擺脈衝（會當理解做一擺改變狀態，嘛叫做時脈週期），稱之為赫茲，按呢 1GHz 平平偌濟赫茲呢
 
@@ -48,7 +48,7 @@ computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro �
 
 * CPU 執行逐條指令所需的時間實際上並無仝，例如 CPU 執行加法佮乘法操作的耗時實際上攏是無仝的。
 * 這馬大多 computer 系統的 memory 管理攏有 cache 技術，所以頻繁存取相仝 address 的 data 佮存取無相鄰 element 所需的時間嘛是無仝的。
-* computer 同時運行濟个程式，逐个 thread 佇搶佔資源。
+* Computer 同時運行濟个程式，逐个 thread 佇搶佔資源。
 
 儘管有真濟因素影響，毋過猶是會當對家己程式的運行時間有一个大體的評估。
 

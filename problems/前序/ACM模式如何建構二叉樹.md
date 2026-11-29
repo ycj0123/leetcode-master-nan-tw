@@ -17,7 +17,7 @@ LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當
 
 ![](../../pics/algo/20210914222335.png)
 
-一直綴著公眾號學 algorithm 的錄友應該知影，我佇 [binary tree：建構 binary tree 登場！](https://mp.weixin.qq.com/s/Dza-fqjTyGrsRw4PWNKdxA)，已經講過，**干焦 inorder 佮 postorder，以及 inorder 佮 preorder 會當確定一欉唯一的 binary tree。preorder 佮 postorder 是袂當確定唯一的 binary tree 的**。
+一直綴著公眾號學 algorithm 的錄友應該知影，我佇 [binary tree：建構 binary tree 登場！](https://mp.weixin.qq.com/s/Dza-fqjTyGrsRw4PWNKdxA)，已經講過，**干焦 inorder 佮 postorder，以及 inorder 佮 preorder 會當確定一欉唯一的 binary tree。Preorder 佮 postorder 是袂當確定唯一的 binary tree 的**。
 
 按呢 [538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw) 的例當中，是按怎一个 sequence（array 抑是 string）就會當確定 binary tree 矣呢？
 
@@ -32,9 +32,9 @@ LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當
 
 我佇 [有關 binary tree，你該了解這些！](https://mp.weixin.qq.com/s/q_eKfL8vmSbSFcptZ3aeRA) 已經詳細講過，binary tree 會當有兩種儲存方式，一種是 linked storage，另外一種是 sequential storage。
 
-linked storage 就是逐家熟似的 binary tree，用指標指向左右 child node。
+Linked storage 就是逐家熟似的 binary tree，用指標指向左右 child node。
 
-sequential storage 就是用一隻 array 來存 binary tree，伊的方式親像圖所示：
+Sequential storage 就是用一隻 array 來存 binary tree，伊的方式親像圖所示：
 
 ![](../../pics/algo/20210914223147.png)
 
@@ -87,7 +87,7 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
 * 予我傳入數值，我會曉！
 * 予我傳入 array，我會曉！
 * 予我傳入 linked list，我也會曉！
-* **予我傳入 binary tree，我憒去矣，啥？傳入 binary tree？binary tree 按怎傳？**
+* **予我傳入 binary tree，我憒去矣，啥？傳入 binary tree？Binary tree 按怎傳？**
 
 其實傳入 binary tree，就是傳入 binary tree 的 root node 的指標，佮傳入 linked list 攏是仝一个 logic。
 

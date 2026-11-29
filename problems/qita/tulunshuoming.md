@@ -1,4 +1,4 @@
-# graph theory module 說明
+# Graph theory module 說明
 
 
 誠濟錄友佇咧催更 graph theory，同時逐家也回饋面試中 depth-first search, DFS 佮 breadth-first search, BFS 也是最近定考的 type。

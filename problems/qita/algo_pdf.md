@@ -62,7 +62,7 @@ PDF 會當做輔助，譬如袂當上網的時陣。
 
 <div align="center"><img src='../../pics/algo/20230816110257.png' width=500 alt=''> </img></div>
 
-這馬我共伊免費分享予錄友們，逐家會當加我的企業微信，備註：簡單自我介紹+pdf，譬如：XX 大學碩二-pdf 抑是 XX 城市 back end 開發-pdf，通過了後，會直接發予逐家。
+這馬我共伊免費分享予錄友們，逐家會當加我的企業微信，備註：簡單自我介紹+PDF，譬如：XX 大學碩二-PDF 抑是 XX 城市 back end 開發-PDF，通過了後，會直接發予逐家。
 
 <div align="center"><img src="../../pics/algo/shuati20250519.jpg" data-img="1" width="200" height="200"></img></div>
 

@@ -1,4 +1,4 @@
-# graph theory 正式發佈！
+# Graph theory 正式發佈！
 
 錄友們！今天佮逐家正式宣布：逐家期盼已久的「程式碼隨想錄 graph theory」正式發佈矣。
 
@@ -8,15 +8,15 @@
 
 ![逐家一直攏佇咧催](../../pics/algo/20240613105618.png)
 
-graph theory 完整版目前已經開放在程式碼隨想錄網站：programmercarl.com
+Graph theory 完整版目前已經開放在程式碼隨想錄網站：programmercarl.com
 
 **「程式碼隨想錄 graph theory」共分為五大 module**，共有三十一篇長文講解：
 
-* depth-first search, DFS 佮 breadth-first search, BFS
-* disjoint set
-* minimum spanning tree, MST
-* topological sort
-* shortest path algorithm
+* Depth-first search, DFS 佮 breadth-first search, BFS
+* Disjoint set
+* Minimum spanning tree, MST
+* Topological sort
+* Shortest path algorithm
 
 ![](../../pics/algo/20240613104436.png)
 
@@ -74,7 +74,7 @@ graph theory 完整版目前已經開放在程式碼隨想錄網站：programmer
 
 ## 為啥物欲出 graph theory
 
-graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是社會招聘抑是校園招聘，攏會考察的知識內容。
+Graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是社會招聘抑是校園招聘，攏會考察的知識內容。
 
 而且 graph theory 應用廣泛，佇逐家做專案開發的時陣，或多或少攏會用著 graph theory 相關知識。
 
@@ -94,14 +94,14 @@ graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是�
 
 而佇程式碼隨想錄 graph theory 章節，**干焦是 shortest path algorithm 方面，我就詳細講解了下底內容**：
 
-* dijkstra 樸素版
-* dijkstra heap optimization 版
+* Dijkstra 樸素版
+* Dijkstra heap optimization 版
 * Bellman_ford
 * Bellman_ford queue optimization algorithm（又名 SPFA）
 * bellman_ford algorithm 判斷 negative cycle
 * bellman_ford 之單源有限 shortest path
 * Floyd-Warshall algorithm 精講
-* heuristic search：A* algorithm
+* Heuristic search：A* algorithm
 
 **常見 shortest path algorithm，我攏無落下**。
 
@@ -119,11 +119,11 @@ graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是�
 
 KamaCoder 專門予逐家準備了 ACM 輸入輸出模式，**graph theory 佇筆試閣有面試中，通常攏是以 ACM 模式來考察逐家**，而逐家習慣佇 LeetCode 刷題（核心程式碼模式），核心程式碼模式共 graph 的儲存佮輸出攏隱藏起來矣。
 
-**graph theory 題目的輸入輸出相對其他章節的題目來講是上僫處理的**。
+**Graph theory 題目的輸入輸出相對其他章節的題目來講是上僫處理的**。
 
 ### 輸入的細節
 
-graph theory 的輸入僫佇 graph 的儲存結構，**若是無練習過 adjacency list 佮 adjacency matrix，誠濟錄友是寫袂出來的**。
+Graph theory 的輸入僫佇 graph 的儲存結構，**若是無練習過 adjacency list 佮 adjacency matrix，誠濟錄友是寫袂出來的**。
 
 而 LeetCode 頂懸是直接予好現成的 data 結構，會當直接用，所以練習袂著 graph 的輸入，也練習袂著 adjacency list 佮 adjacency matrix。
 

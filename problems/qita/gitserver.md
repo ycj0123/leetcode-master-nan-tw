@@ -53,7 +53,7 @@
 
 本文會採用 CentOS 系統來部署 Git 私服
 
-## server 端安裝 Git
+## Server 端安裝 Git
 
 切換至 root 帳號
 
@@ -110,7 +110,7 @@ yum install git
 git --version
 ```
 
-## server 端設定 Git 帳號
+## Server 端設定 Git 帳號
 
 建立一个 git 的 Linux 帳號，這个帳號干焦做 Git 私服的操作，嘛是為了安全起見
 
@@ -134,7 +134,7 @@ passwd gitpassword
 /home/git
 ```
 
-## server 端金鑰管理
+## Server 端金鑰管理
 
 建立 `.ssh` directory，若是 `.ssh` 已經存在矣，會當忽略這一項
 
@@ -199,7 +199,7 @@ ssh git@127.0.0.1
 
 若是會當免密碼登入，按呢就說明 server 端金鑰 configuration 成功矣
 
-## server 端部署 Git repository
+## Server 端部署 Git repository
 
 咱閣登入到 Git server 端，切換成 git 帳號
 
@@ -238,7 +238,7 @@ git clone https://github.com/youngyangyang04/NoSQLAttack.git
 [git@localhost git]# cd world.git
 ```
 
-initialization 咱的 `world` repository
+Initialization 咱的 `world` repository
 
 ```
 git init --bare
@@ -308,4 +308,4 @@ git push -u origin master
 
 遮就是規个 Git 私服搭建的全過程，安全問題我嘛予逐家 enumeration 出來矣，紲落來好好享受家己的 Git 私服吧
 
-**enjoy!**
+**Enjoy!**

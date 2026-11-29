@@ -204,7 +204,7 @@
 8. [Binary tree：101. symmetric binary tree](./problems/0101.對稱二叉樹.md)
 9. [Binary tree：104. binary tree 的最大 depth](./problems/0104.二叉樹的最大深度.md)
 10. [Binary tree：111. binary tree 的最小 depth](./problems/0111.二叉樹的最小深度.md)
-11. [Binary tree：222. complete binary tree 的 node 个數](./problems/0222.完全二叉樹的節點個數.md)
+11. [Binary tree：222. complete binary tree 的 node 數量](./problems/0222.完全二叉樹的節點個數.md)
 12. [Binary tree：110. balanced binary tree](./problems/0110.平衡二叉樹.md)
 13. [Binary tree：257. binary tree 的所有路徑](./problems/0257.二叉樹的所有路徑.md)
 14. [本禮拜小結！（binary tree）](./problems/週總結/20201003二叉樹週末總結.md)

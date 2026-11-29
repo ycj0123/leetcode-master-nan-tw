@@ -9,7 +9,7 @@ LeetCode 已經共劍指 Offer 題目下架，所以我佇 KamaCoder 頂面共�
 
 [KamaCoder 題目連結](https://kamacoder.com/problempage.php?pid=1064)
 
-給定一个 strings，伊包含小寫字母佮數字 character，請編寫一个函數（function），共 string 中的字母 character 保持 invariant，而共逐个數字 character 替換為 number。 
+給定一个 strings，伊包含小寫字母佮數字 character，請編寫一个函數（function），共 string 中的字母 character 保持 invariant，而共逐數量字 character 替換為 number。 
 
 例如，對輸入 string "a1b2c3" 來講，函數應該共伊轉換做 "anumberbnumbercnumber"。  
 
@@ -17,7 +17,7 @@ LeetCode 已經共劍指 Offer 題目下架，所以我佇 KamaCoder 頂面共�
 
 輸入：一个 string s,s 干焦包含小寫字母佮數字 character。
 
-輸出：印出一个新的 string，其中逐个數字 character 攏予替換做 number 
+輸出：印出一个新的 string，其中逐數量字 character 攏予替換做 number 
 
 例輸入：a1b2c3  
 
@@ -29,7 +29,7 @@ Data 範圍：1 <= s.length < 10000。
 
 若是想欲共這道題目做到極致，就莫干焦用額外的 auxiliary space 矣！ （毋過使用 Java 刷題的錄友，一定愛使用 auxiliary space，因為 Java 內底的 string 袂當修改）
 
-首先擴充陣列（array）到逐个數字 character 替換成 "number" 了後的大細。
+首先擴充陣列（array）到逐數量字 character 替換成 "number" 了後的大細。
 
 例如 string "a5b" 的長度為 3，按呢共數字 character 變成 string "number" 了後的 string 為 "anumberb" 長度為 8。 
 
@@ -60,7 +60,7 @@ using namespace std;
 int main() {
     string s;
     while (cin >> s) {
-        int count = 0; // 統計數字的個數
+        int count = 0; // 統計數字的數量
         int sOldSize = s.size();
         for (int i = 0; i < s.size(); i++) {
             if (s[i] >= '0' && s[i] <= '9') {

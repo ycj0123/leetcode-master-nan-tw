@@ -47,7 +47,7 @@ Computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro �
 佇寫測試程式測 1s 內底處理偌大數量級 data 的時陣，有三點需要注意：
 
 * CPU 執行逐條指令所需的時間實際上並無仝，例如 CPU 執行加法佮乘法操作的耗時實際上攏是無仝的。
-* 這馬大多 computer 系統的 memory 管理攏有 cache 技術，所以頻繁存取相仝 address 的 data 佮存取無相鄰 element 所需的時間嘛是無仝的。
+* 這馬大多 computer 系統的 memory 管理攏有 cache 技術，所以頻繁存取相仝 address 的 data 佮存取無相鄰元素（element）所需的時間嘛是無仝的。
 * Computer 同時運行濟个程式，逐个 thread 佇搶佔資源。
 
 儘管有真濟因素影響，毋過猶是會當對家己程式的運行時間有一个大體的評估。
@@ -65,7 +65,7 @@ Computer 的運算速度主要看 CPU 的 configuration，以 2015 年 MacPro �
 
 測試硬體：2015 年 MacPro，CPU configuration：2.7 GHz Dual-Core Intel Core i5
 
-實作三个 function，time complexity 分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
+實作三个函數（function），time complexity 分別是 O(n) , O(n^2), O(nlog n)，使用加法運算來統一測試。
 
 ```CPP
 // O(n)
@@ -104,7 +104,7 @@ void function3(long long n) {
 
 ```
 
-來看一下這三个 function 隨著 n 的規模變化，耗時會產生偌大的變化，先測 function1，就共 function2 佮 function3 comment 掉
+來看一下這三个函數隨著 n 的規模變化，耗時會產生偌大的變化，先測 function1，就共 function2 佮 function3 comment 掉
 
 ```CPP
 int main() {

@@ -108,19 +108,19 @@
 
 這本冊毋但佇題目編排頂懸精心設計，而且佇針對讀者上頭痛的 algorithm 問題頂懸做詳細閣深入的講解。
 
-* 有關 dynamic programming, DP，攏知影 recurrence formula 的重要性，毋過 dp array 的含義、dp array 的 initialization、traversal 順序以及按怎印出 dp array 來排查 Bug，遮的攏誠重要。例如，解決 knapsack problem 的時陣，traversal 順序才是上關鍵的，也是上僫理解的。
+* 有關 dynamic programming, DP，攏知影 recurrence formula 的重要性，毋過 dp 陣列（array）的含義、dp 陣列的 initialization、巡迴（traversal）順序以及按怎印出 dp 陣列來排查 Bug，遮的攏誠重要。例如，解決 knapsack problem 的時陣，巡迴順序才是上關鍵的，也是上僫理解的。
 
 * 有關 backtracking algorithm，題目要求 set 之間袂使重複，按呢就需要 deduplication，各種 data 攏講愛 deduplication，毋過無講清楚是「樹層 deduplication」抑是「樹枝 deduplication」——這是我為著說明 deduplication 的過程而創造的兩个詞彙。
 
 * 有關 KMP algorithm，攏知影使用 prefix table 進行回退，毋過啥物是 prefix table，為啥物一定愛用 prefix table，根據 prefix table 回退有幾種方式，遮的煞無講清楚，導致最後逐家看甲霧嗄嗄。
 
-* 有關 binary tree，無仝的 traversal 順序伊的 recursive function 究竟按怎安排，recursive function 啥物時陣需要 return value，啥物時陣免 return value，啥物情況下分別使用 preorder traversal、inorder traversal、post-order traversal，iteration 法閣愛按怎實作，遮的攏決定對 binary tree 的理解敢有到位。
+* 有關 binary tree，無仝的巡迴順序伊的 recursive function 究竟按怎安排，recursive function 啥物時陣需要 return value，啥物時陣免 return value，啥物情況下分別使用前序巡迴（preorder traversal）、中序巡迴（inorder traversal）、後序巡迴（post-order traversal），iteration 法閣愛按怎實作，遮的攏決定對 binary tree 的理解敢有到位。
 
 同時我針對逐个專題的特點，整理出伊通用的解法套路。
 
 例如：
 
-* 佇 binary tree 專題中，總結 recursion「三部曲」來幫助讀者掌握 binary tree 中各種 traversal 方式的寫法。
+* 佇 binary tree 專題中，總結 recursion「三部曲」來幫助讀者掌握 binary tree 中各種巡迴方式的寫法。
 * Backtracking algorithm 中的 backtracking「三部曲」會當幫助讀者理解 backtracking algorithm 晦澀難懂的過程。
 * DP 中的動規「五部曲」會當幫助讀者佇一套思考框架下底去解決 DP 題目。
 

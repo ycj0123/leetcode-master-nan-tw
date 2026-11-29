@@ -71,9 +71,9 @@ LeetCode 是專門針對 algorithm 練習的題庫，LeetCode 這馬也推出了
 
 **簡單程式碼一定愛會當手寫出來，莫傷過依賴 IDE 的 autocomplete。**
 
-例如寫一个 reverse binary tree 的 function，真濟同學佇刷了真濟 LeetCode 頂面的題目
+例如寫一个 reverse binary tree 的函數（function），真濟同學佇刷了真濟 LeetCode 頂面的題目
 
-毋過 LeetCode 頂面一般攏共 binary tree 的結構已經定義好了，所以會當上來直接寫 function 的實作
+毋過 LeetCode 頂面一般攏共 binary tree 的結構已經定義好了，所以會當上來直接寫函數的實作
 
 毋過面試的時陣愛佇白紙頂面寫程式碼，一寡同學一下子毋知影 binary tree 的定義應該按怎寫，毋是結構體定義了無著，就是袂記得按怎寫指標。
 

@@ -3,7 +3,7 @@
 
 真濟錄友攏問過我一个問題，就是 LeetCode 頂面的程式碼按怎佇本地 compile 執行？
 
-其實佇程式碼隨想錄刷題群組內底也定定出現這个場景，就是錄友發一段程式碼上來，問逐家這个程式碼按怎有問題？若是我看著矣一般我的回覆：攏是共彼幾个 variable 抑是 array 印出一下看覓對無，就知影矣。
+其實佇程式碼隨想錄刷題群組內底也定定出現這个場景，就是錄友發一段程式碼上來，問逐家這个程式碼按怎有問題？若是我看著矣一般我的回覆：攏是共彼幾个 variable 抑是陣列（array）印出一下看覓對無，就知影矣。
 
 然後錄友就問矣：按怎印出 log 呢？
 
@@ -51,7 +51,7 @@ int main() {
 
 我用的是 Linux 下 gcc 來 compile 的，估計貼到其他 compiler 也無問題。
 
-程式碼中會當看出，其實就是定義一个 `main` function，構造一个輸入範例，然後定義一个 `solution` variable，呼叫 `minCostClimbingStairs` function 著會使矣。
+程式碼中會當看出，其實就是定義一个 `main` 函數（function），構造一个輸入範例，然後定義一个 `solution` variable，呼叫 `minCostClimbingStairs` 函數著會使矣。
 
 這時陣逐家就會當隨意構造 test data，然後想欲按怎印出日誌就按怎印出日誌，無揣袂出的 bug。
 

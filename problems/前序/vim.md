@@ -80,7 +80,7 @@ sh install.sh
 目前 PowerVim 支援像下跤按呢功能，遮的攏是家己 configuration 的：
 
 * CPP、PHP、Java 程式碼補全，若是需要其他語言補全，會使自行 configuration keyword list 佇 `PowerVim/.vim/dictionary` directory 下
-* 顯示檔案 function variable list
+* 顯示檔案函數（function） variable list
 * MiniBuf 顯示拍開過的檔案
 * Syntax highlighting 支援 C++ (including C++11)、Go、Java、PHP、HTML、JSON 佮 Markdown
 * 顯示 Git 狀態，佮主幹抑是 branch 的添加修改刪除的情況

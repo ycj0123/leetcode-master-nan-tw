@@ -7,7 +7,7 @@
 
 # Greedy algorithm：根據身高重建 queue（續集）
 
-佇講解[greedy algorithm：根據身高重建 queue](./0406.根據身高重建隊列.md)內底，咱提著了使用 vector（C++ 內底的 dynamic array）來進行 insert 操作是費時的。
+佇講解[greedy algorithm：根據身高重建 queue](./0406.根據身高重建隊列.md)內底，咱提著了使用 vector（C++ 內底的 dynamic array（array））來進行 insert 操作是費時的。
 
 遮專門寫一篇文章來詳細講一講這个問題。
 
@@ -37,7 +37,7 @@ public:
 耗時像下跤按呢：
 ![vectorinsert](../pics/algo/20201218203611181.png)
 
-伊直觀頂懸來看 array 的 insert 操作是 O(n) 的，整體程式碼的 time complexity 是 O(n^2)。
+伊直觀頂懸來看陣列的 insert 操作是 O(n) 的，整體程式碼的 time complexity 是 O(n^2)。
 
 按呢一分析敢若佮版本二 linked list 實作的 time complexity 是相仝的啊，為啥物提交了後效率會差距遮爾大呢？
 
@@ -54,7 +54,7 @@ public:
         sort (people.begin(), people.end(), cmp);
         list<vector<int>> que; // list 底層是 linked list 實作，insert 效率比 vector 懸真濟
         for (int i = 0; i < people.size(); i++) {
-            int position = people[i][1]; // insert 到 subscript 為 position 的位置
+            int position = people[i][1]; // insert 到下添字為 position 的位置
             std::list<vector<int>>::iterator it = que.begin();
             while (position--) { // 揣 insert 位置
                 it++;
@@ -70,15 +70,15 @@ public:
 
 ![使用 linked list](../pics/algo/20201218200756257.png)
 
-逐家攏知影對普通 array 來講，一旦定義了大細就袂當改變，例如 `int a[10];`，這个 array a 上濟干焦會當囥 10 个 element，改袂了的。
+逐家攏知影對普通陣列來講，一旦定義了大細就袂當改變，例如 `int a[10];`，這个陣列 a 上濟干焦會當囥 10 个元素（element），改袂了的。
 
-對 dynamic array 來講，就是會當毋免關心初始時陣的大細，會當隨意往內底囥 data，按呢耗時的原因就佇 dynamic array 的底層實作。
+對動態陣列（dynamic array）來講，就是會當毋免關心初始時陣的大細，會當隨意往內底囥 data，按呢耗時的原因就佇動態陣列的底層實作。
 
-Dynamic array 為啥物會當無受初始大細的限制，會當隨意 push_back data 呢？
+動態陣列為啥物會當無受初始大細的限制，會當隨意 push_back data 呢？
 
-**首先 vector 的底層實作嘛是普通 array**。
+**首先 vector 的底層實作嘛是普通陣列**。
 
-vector 的大細有兩个維度，一个是 size 一个是 capacity，size 就是咱平時用來 traversal vector 時陣用的，例如：
+vector 的大細有兩个維度，一个是 sài-jù 一个是 capacity，sài-jù 就是咱平時用來巡迴（traversal） vector 時陣用的，例如：
 
 ```
 for (int i = 0; i < vec.size(); i++) {
@@ -86,22 +86,22 @@ for (int i = 0; i < vec.size(); i++) {
 }
 ```
 
-而 capacity 是 vector 底層 array（就是普通 array）的大細，capacity 並無一定就是 size。
+而 capacity 是 vector 底層陣列（就是普通 array）的大細，capacity 並無一定就是 sài-jù。
 
-當 insert data 的時陣，若是已經較大 capacity，capacity 會成倍擴容，但對外暴露的 size 其實干焦是 +1。
+當 insert data 的時陣，若是已經較大 capacity，capacity 會成倍擴容，但對外暴露的 sài-jù 其實干焦是 +1。
 
-按呢既然 vector 底層實作是普通 array，按怎擴容的？
+按呢既然 vector 底層實作是普通陣列，按怎擴容的？
 
-就是重新申請一个大細是原 array 二倍的 array，然後共 data 攏複製過去，並釋放原 array memory。（著，就是遮爾原始粗暴的方法！）
+就是重新申請一个大細是原陣列二倍的陣列，然後共 data 攏複製過去，並釋放原陣列 memory。（著，就是遮爾原始粗暴的方法！）
 
 舉一个例，如圖：
 ![vector原理](../pics/algo/20201218185902217.png)
 
-原 vector 內底的 size 佮 capacity 相仝攏是 3，initialization 為 1 2 3，這時陣欲 push_back 一个 element 4。
+原 vector 內底的 sài-jù 佮 capacity 相仝攏是 3，initialization 為 1 2 3，這時陣欲 push_back 一个元素 4。
 
-按呢底層其實就愛申請一个大細為 6 的普通 array，並且共原 element 複製過去，釋放原 array memory，**注意圖內底層 array 的 memory 起始 address 已經變矣**。
+按呢底層其實就愛申請一个大細為 6 的普通陣列，並且共原元素複製過去，釋放原陣列 memory，**注意圖內底層陣列的 memory 起始 address 已經變矣**。
 
-**同時嘛注意這時陣 capacity 佮 size 的變化，關鍵的所在我攏標紅矣**。
+**同時嘛注意這時陣 capacity 佮 sài-jù 的變化，關鍵的所在我攏標紅矣**。
 
 而佇[greedy algorithm：根據身高重建 queue](./0406.根據身高重建隊列.md)內底，咱使用 vector 來做 insert 的操作，這時陣逐家可能會發現，**雖然表面頂懸複雜度是 O(n^2)，毋過其底層攏毋知影額外做了偌濟擺全量複製矣，所以算上 vector 的底層複製，整體 time complexity 會當認為是 O(n^2 + t × n) 級別的，t 是底層複製的次數**。
 
@@ -126,7 +126,7 @@ public:
         for (int i = 0; i < people.size(); i++) {
             int position = people[i][1];
             if (position == que.size() - 1) que[position] = people[i];
-            else { // 共 insert 位置後壁的 element 整體向後移
+            else { // 共 insert 位置後壁的元素整體向後移
                 for (int j = que.size() - 2; j >= position; j--) que[j + 1] = que[j];
                 que[position] = people[i];
             }
@@ -146,11 +146,11 @@ public:
 
 一方面是 LeetCode 的耗時統計本來就無啥準，忽懸忽低的，干焦會當測個大概。
 
-另一方面：可能是就算避免了 vector 的底層擴容，但這个固定大細的 array，逐擺向後移動 element assignment 的次數比方法一內底移動 assignment 的次數欲濟真濟。
+另一方面：可能是就算避免了 vector 的底層擴容，但這个固定大細的陣列，逐擺向後移動元素 assignment 的次數比方法一內底移動 assignment 的次數欲濟真濟。
 
-因為方法一內底一開始 array 是真細的，insert 操作，向後移動 element 次數較少，即使有偶爾的擴容操作。而方法三逐擺攏是按照最大 array 規模向後移動 element 的。
+因為方法一內底一開始陣列是真細的，insert 操作，向後移動元素次數較少，即使有偶爾的擴容操作。而方法三逐擺攏是按照最大陣列規模向後移動元素的。
 
-所以對兩種使用 array 的方法一佮方法三來講，嘛無好確定啥人優，但一定攏無使用法二 linked list 的效率懸！
+所以對兩種使用陣列的方法一佮方法三來講，嘛無好確定啥人優，但一定攏無使用法二 linked list 的效率懸！
 
 一波分析了後，對[greedy algorithm：根據身高重建 queue](./0406.根據身高重建隊列.md)來講，逐家就安心使用 linked list 吧！莫折騰矣，親像我替逐家折騰了一下。
 
@@ -202,7 +202,7 @@ Go 內底 slice 的 `append` 操作佮 C++ 內底 vector 的擴容機制基本�
 
 具體來講，當目前 slice 的長度較細 **1024** 時，執行 `append` 操作，新 slice 的 capacity 會變成目前的 2 倍；而當 slice 長度較大抑是平平 **1024** 時，slice 的擴容變成了逐擺增加目前 slice 長度的 **1/4**。
 
-佇 Go Slice 的底層實作內底，若是 capacity 無夠時，會做一个 reslice 的操作，底層 array 嘛會重新予複製到另外一塊 memory 區域內底，所以 `append` 一个 element，無一定是 O(1)，嘛可能是 O(n) 喔。
+佇 Go Slice 的底層實作內底，若是 capacity 無夠時，會做一个 reslice 的操作，底層陣列嘛會重新予複製到另外一塊 memory 區域內底，所以 `append` 一个元素，無一定是 O(1)，嘛可能是 O(n) 喔。
 
 
 

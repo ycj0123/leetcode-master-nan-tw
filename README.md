@@ -62,12 +62,12 @@
 
 ## 🚀 按怎使用本攻略
 
-1. **對頭開始**：照 module 順序「array → linked list → hash table → … → graph theory」。
+1. **對頭開始**：照 module 順序「陣列（array） → linked list → hash table → … → graph theory」。
 2. **紮問題來學**：逐个 module 先看「理論基礎」，才閣刷對應題單。
 3. **及時檢討回顧**：刷完一个 module，閱讀「總結篇」，形成**完整知識閉環**。
 4. **語言無設限**：題解以 C++ 講解為主，附多語言程式碼，解題思路通用。
 
-> **建議**：新手先刷「array/linked list/hash/string」，才閣進階到「binary tree/backtracking/greedy/dynamic programming, DP/graph theory」。
+> **建議**：新手先刷「陣列/linked list/hash/string」，才閣進階到「binary tree/backtracking/greedy/dynamic programming, DP/graph theory」。
 
 ---
 
@@ -94,25 +94,25 @@
 </details>
 
 <details>
-<summary><b>array</b></summary>
+<summary><b>陣列</b></summary>
 
 
-1. [Array 傷過簡單，毋過你應該愛了解遮的！](./problems/陣列理論基礎.md)
-2. [Array：704. binary search](./problems/0704.二分查找.md)
-3. [Array：27. 移除 element](./problems/0027.移除元素.md)
-4. [Array：977. 有排列的 array 的平方](./problems/0977.有序陣列的平方.md)
-5. [Array：209. 長度上細的 subarray](./problems/0209.長度最小的子陣列.md)
-6. [Array：interval 和](./problems/kamacoder/0058.區間和.md)
-7. [Array：開發商買土地](./problems/kamacoder/0044.開發商購買土地.md)
-8. [Array：59. spiral matrix II](./problems/0059.螺旋矩陣II.md)
-9. [Array：總結篇](./problems/陣列總結篇.md)
+1. [陣列傷過簡單，毋過你應該愛了解遮的！](./problems/陣列理論基礎.md)
+2. [陣列：704. binary search](./problems/0704.二分查找.md)
+3. [陣列：27. 移除元素（element）](./problems/0027.移除元素.md)
+4. [陣列：977. 有排列的陣列（ordered array）的平方](./problems/0977.有序陣列的平方.md)
+5. [陣列：209. 長度上細的囝陣列（subarray）](./problems/0209.長度最小的子陣列.md)
+6. [陣列：interval 和](./problems/kamacoder/0058.區間和.md)
+7. [陣列：開發商買土地](./problems/kamacoder/0044.開發商購買土地.md)
+8. [陣列：59. spiral matrix II](./problems/0059.螺旋矩陣II.md)
+9. [陣列：總結篇](./problems/陣列總結篇.md)
 </details>
 
 <details>
 <summary><b>linked list</b></summary>
 
 1. [有關 linked list，你應該愛了解遮的！](./problems/鏈接串列理論基礎.md)
-2. [Linked list：203. 移除 linked list element](./problems/0203.移除鏈接串列元素.md)
+2. [Linked list：203. 移除 linked list 元素](./problems/0203.移除鏈接串列元素.md)
 3. [Linked list：707. 設計 linked list](./problems/0707.設計鏈接串列.md)
 4. [Linked list：206. 翻轉 linked list](./problems/0206.反轉鏈接串列.md)
 5. [Linked list：24. swap linked list 內底的 node](./problems/0024.兩兩交換鏈接串列中的節點.md)
@@ -130,7 +130,7 @@
 1. [有關 hash table，你應該愛了解遮的！](./problems/雜湊表理論基礎.md)
 2. [Hash table：242. 有效的 anagram](./problems/0242.有效的字母異位詞.md)
 3. [Hash table：1002. 揣常用 character](./problems/1002.查找常用字符.md)
-4. [Hash table：349. 兩个 array 的 intersection](./problems/0349.兩個陣列的交集.md)
+4. [Hash table：349. 兩个陣列的 intersection](./problems/0349.兩個陣列的交集.md)
 5. [Hash table：202. 快樂數](./problems/0202.快樂數.md)
 6. [Hash table：1. 兩數之和](./problems/0001.兩數之和.md)
 7. [Hash table：454. 四數相加 II](./problems/0454.四數相加II.md)
@@ -157,9 +157,9 @@
 <details>
 <summary><b>雙指標</b></summary>
 
-雙指標基本攏是應用佇 array、string 佮 linked list 的題目頂懸
+雙指標基本攏是應用佇陣列、string 佮 linked list 的題目頂懸
 
-1. [Array：27. 移除 element](./problems/0027.移除元素.md)
+1. [陣列：27. 移除元素](./problems/0027.移除元素.md)
 2. [string：344. reverse string](./problems/0344.反轉字串.md)
 3. [string：替換數字](./problems/kamacoder/0054.替換數字.md)
 4. [string：151. 翻轉 string 內底的單字](./problems/0151.反轉字串裡的單詞.md)
@@ -182,7 +182,7 @@
 5. [Stack 佮 queue：1047. 刣掉 string 內底所有相鄰重複項](./problems/1047.刪除字串中的所有相鄰重複項.md)
 6. [Stack 佮 queue：150. reverse Polish notation 求值](./problems/0150.逆波蘭表式求值.md)
 7. [Stack 佮 queue：239. sliding windows 最大值](./problems/0239.滑動視窗最大值.md)
-8. [Stack 佮 queue：347. 頭前 K 个高頻 element](./problems/0347.前K個高頻元素.md)
+8. [Stack 佮 queue：347. 頭前 K 个高頻元素](./problems/0347.前K個高頻元素.md)
 9. [Stack 佮 queue：總結篇！](./problems/堆疊與佇列總結.md)
 </details>
 
@@ -195,10 +195,10 @@
 <img src='./pics/algo/20240424172231.png' width=600 alt='binary tree 大綱'> </img></div>
 
 1. [有關 binary tree，你應該愛了解遮的！](./problems/二叉樹理論基礎.md)
-2. [Binary tree：binary tree 的 recursion traversal](./problems/二叉樹的遞迴遍歷.md)
-3. [Binary tree：binary tree 的 iteration traversal](./problems/二叉樹的疊代遍歷.md)
+2. [Binary tree：binary tree 的 recursion 巡迴（traversal）](./problems/二叉樹的遞迴遍歷.md)
+3. [Binary tree：binary tree 的 iteration 巡迴](./problems/二叉樹的疊代遍歷.md)
 4. [Binary tree：binary tree 的統一 iteration 法](./problems/二叉樹的統一疊代法.md)
-5. [Binary tree：binary tree 的 level order traversal](./problems/0102.二元樹的層次序走訪.md)
+5. [Binary tree：binary tree 的層次序巡迴（level order traversal）](./problems/0102.二元樹的層次序走訪.md)
 6. [Binary tree：226. 翻轉 binary tree](./problems/0226.反轉二叉樹.md)
 7. [本禮拜小結！（binary tree）](./problems/週總結/20200927二叉樹週末總結.md)
 8. [Binary tree：101. symmetric binary tree](./problems/0101.對稱二叉樹.md)
@@ -225,7 +225,7 @@
 30. [Binary tree：701. search tree 內底的插入操作](./problems/0701.二叉搜索樹中的插入操作.md)
 31. [Binary tree：450. search tree 內底的刪除操作](./problems/0450.刪除二叉搜索樹中的節點.md)
 32. [Binary tree：669. 修剪 binary search tree](./problems/0669.修剪二叉搜索樹.md)
-33. [Binary tree：108. 共有排列的 array 轉換做 binary search tree](./problems/0108.將有序陣列轉換為二叉搜索樹.md)
+33. [Binary tree：108. 共有排列的陣列轉換做 binary search tree](./problems/0108.將有序陣列轉換為二叉搜索樹.md)
 34. [Binary tree：538. 共 binary search tree 轉換做累加 tree](./problems/0538.把二叉搜索樹轉換為累加樹.md)
 35. [Binary tree：總結篇！（需要掌握的 binary tree 技能攏佇遮矣）](./problems/二叉樹總結篇.md)
 </details>
@@ -269,12 +269,12 @@
 1. [有關 greedy algorithm，你應該愛了解遮的！](./problems/貪心演算法理論基礎.md)
 2. [Greedy algorithm：455. 分發餅乾](./problems/0455.分發餅乾.md)
 3. [Greedy algorithm：376. 擺動 sequence](./problems/0376.擺動序列.md)
-4. [Greedy algorithm：53. 最大 subarray 和](./problems/0053.最大子序和.md)
+4. [Greedy algorithm：53. 最大囝陣列和](./problems/0053.最大子序和.md)
 5. [本禮拜小結！（greedy algorithm 系列一）](./problems/週總結/20201126貪心週末總結.md)
 6. [Greedy algorithm：122. 買賣股票上好的時機 II](./problems/0122.買賣股票的最佳時機II.md)
 7. [Greedy algorithm：55. 跳躍遊戲](./problems/0055.跳躍遊戲.md)
 8. [Greedy algorithm：45. 跳躍遊戲 II](./problems/0045.跳躍遊戲II.md)
-9. [Greedy algorithm：1005. K 擺取反了後最大化的 array 和](./problems/1005.K次取反後最大化的陣列和.md)
+9. [Greedy algorithm：1005. K 擺取反了後最大化的陣列和](./problems/1005.K次取反後最大化的陣列和.md)
 10. [本禮拜小結！（greedy algorithm 系列二）](./problems/週總結/20201203貪心週末總結.md)
 11. [Greedy algorithm：134. 加油站](./problems/0134.加油站.md)
 12. [Greedy algorithm：135. 分發糖果](./problems/0135.分發糖果.md)
@@ -305,7 +305,7 @@ Dynamic programming 專題已經開始啦，袂赴解說矣，夥伴們緊上車
 5. [本禮拜小結！（dynamic programming 系列一）](./problems/週總結/20210107動規週末總結.md)
 6. [Dynamic programming：62. 無仝路徑](./problems/0062.不同路徑.md)
 7. [Dynamic programming：63. 無仝路徑 II](./problems/0063.不同路徑II.md)
-8. [Dynamic programming：343. integer 拆分](./problems/0343.整數拆分.md)
+8. [Dynamic programming：343. 整數（integer）拆分](./problems/0343.整數拆分.md)
 9. [Dynamic programming：96. 無仝的 binary search tree](./problems/0096.不同的二叉搜索樹.md)
 10. [本禮拜小結！（dynamic programming 系列二）](./problems/週總結/20210114動規週末總結.md)
 
@@ -314,7 +314,7 @@ Knapsack problem 系列：
 <img src='./pics/algo/动态规划-背包问题总结.png' width=500 alt='knapsack problem 大綱'> </img></div>
 
 
-11. [Dynamic programming：0/1 knapsack problem（0/1 knapsack problem）理論基礎（two-dimensional（2D）dp array）](./problems/背包理論基礎01背包-1.md)
+11. [Dynamic programming：0/1 knapsack problem（0/1 knapsack problem）理論基礎（二次元（two-dimensional）（2D）dp 陣列）](./problems/背包理論基礎01背包-1.md)
 12. [Dynamic programming：0/1 knapsack problem 理論基礎（one dimension dp array）](./problems/背包理論基礎01背包-2.md)
 13. [Dynamic programming：416. 分割等和 subset](./problems/0416.分割等和子集.md)
 14. [Dynamic programming：1049. 最後一塊石頭的重量 II](./problems/1049.最後一塊石頭的重量II.md)
@@ -362,10 +362,10 @@ Subsequence 系列：
 
 41. [Dynamic programming：300. longest increasing subsequence](./problems/0300.最長上升次序列.md)
 42. [Dynamic programming：674. 上長連續遞增 sequence](./problems/0674.最長連續遞增序列.md)
-43. [Dynamic programming：718. 上長重複 subarray](./problems/0718.最長重複子陣列.md)
+43. [Dynamic programming：718. 上長重複囝陣列](./problems/0718.最長重複子陣列.md)
 44. [Dynamic programming：1143. longest common subsequence](./problems/1143.最長公共次序列.md)
 45. [Dynamic programming：1035. 無相交的線](./problems/1035.不相交的线.md)
-46. [Dynamic programming：53. 最大 subarray 和](./problems/0053.最大子序和（動態規劃）.md)
+46. [Dynamic programming：53. 最大囝陣列和](./problems/0053.最大子序和（動態規劃）.md)
 47. [Dynamic programming：392. 判斷 subsequence](./problems/0392.判斷次序列.md)
 48. [Dynamic programming：115. 無仝的 subsequence](./problems/0115.不同的次序列.md)
 49. [Dynamic programming：583. 兩个 string 的刪除操作](./problems/0583.兩個字串的刪除操作.md)
@@ -381,8 +381,8 @@ Subsequence 系列：
 
 
 1. [Monotonic stack：739. 逐工溫度](./problems/0739.每日溫度.md)
-2. [Monotonic stack：496. 後一个閣較大 element I](./problems/0496.下一個更大元素I.md)
-3. [Monotonic stack：503. 後一个閣較大 element II](./problems/0503.下一個更大元素II.md)
+2. [Monotonic stack：496. 後一个閣較大元素 I](./problems/0496.下一個更大元素I.md)
+3. [Monotonic stack：503. 後一个閣較大元素 II](./problems/0503.下一個更大元素II.md)
 4. [Monotonic stack：42. 接雨水](./problems/0042.接雨水.md)
 5. [Monotonic stack：84. histogram 內底上大的 rectangle](./problems/0084.柱狀圖中最大的矩形.md)
 </details>
@@ -412,7 +412,7 @@ Subsequence 系列：
 18. [Graph theory：redundant 連接 II](./problems/kamacoder/0109.冗餘連接II.md)
 19. [Graph theory：minimum spanning tree, MST 之 prim](./problems/kamacoder/0053.尋寶-prim.md)
 20. [Graph theory：minimum spanning tree 之 kruskal](./problems/kamacoder/0053.尋寶-Kruskal.md)
-21. [Graph theory：topological sort](./problems/kamacoder/0117.軟體建置.md)
+21. [Graph theory：拓樸排列（topological sort）](./problems/kamacoder/0117.軟體建置.md)
 22. [Graph theory：Dijkstra（樸素版）](./problems/kamacoder/0047.參會dijkstra樸素.md)
 23. [Graph theory：Dijkstra（heap optimization 版）](./problems/kamacoder/0047.參會dijkstra堆積.md)
 24. [Graph theory：Bellman_ford algorithm](./problems/kamacoder/0094.城市間貨物運輸I.md)

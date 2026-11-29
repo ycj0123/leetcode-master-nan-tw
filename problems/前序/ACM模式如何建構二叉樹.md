@@ -5,7 +5,7 @@
 
 定定有錄友問，binary tree 的題目中輸入 test case 佇 ACM 模式下面應該欲按怎建構呢？
 
-LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當建構成 binary tree 呢？
+LeetCode 頂面的題目，輸入 test case 就予一个陣列（array），按怎就會當建構成 binary tree 呢？
 
 這擺就共逐家好好仔講一擺！
 
@@ -13,7 +13,7 @@ LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當
 
 [538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw)
 
-伊的輸入 test case，就是用一隻 array 來表述 binary tree，像下跤按呢：
+伊的輸入 test case，就是用一隻陣列來表述 binary tree，像下跤按呢：
 
 ![](../../pics/algo/20210914222335.png)
 
@@ -26,7 +26,7 @@ LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當
 閣看一擺這个輸入 sequence 佮對應的 binary tree。
 ![](../../pics/algo/20210914222335.png)
 
-對 binary tree 推導到 sequence，逐家會當發現這就是 level order traversal。
+對 binary tree 推導到 sequence，逐家會當發現這就是層次序巡迴（level order traversal）。
 
 毋過對 sequence 推導到 binary tree，真濟同學就看袂捌矣，這愛按怎轉換呢。
 
@@ -34,11 +34,11 @@ LeetCode 頂面的題目，輸入 test case 就予一个 array，按怎就會當
 
 Linked storage 就是逐家熟似的 binary tree，用指標指向左右 child node。
 
-Sequential storage 就是用一隻 array 來存 binary tree，伊的方式親像圖所示：
+Sequential storage 就是用一隻陣列來存 binary tree，伊的方式親像圖所示：
 
 ![](../../pics/algo/20210914223147.png)
 
-按呢這時陣逐家敢毋是應該知影矣，array 按怎轉化成 binary tree 矣。**若是 father node 的 array index 是 i，按呢伊的左 child node index 就是 i * 2 + 1，右 child node index 就是 i * 2 + 2**。
+按呢這時陣逐家敢毋是應該知影矣，陣列按怎轉化成 binary tree 矣。**若是 father node 的陣列 ín-tik-sù（index） 是 i，按呢伊的左 child node ín-tik-sù 就是 i * 2 + 1，右 child node ín-tik-sù 就是 i * 2 + 2**。
 
 按呢遮又有同學疑惑矣，遮的我都捌矣，毋過我猶是毋知影應該按怎建構。
 
@@ -78,14 +78,14 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
 }
 ```
 
-這个 function 最後 return 的指標就是 root node 的指標，這就是傳入 binary tree 的格式矣，也就是 LeetCode 頂面的 test case 輸入格式，親像圖：
+這个函數（function）最後 return 的指標就是 root node 的指標，這就是傳入 binary tree 的格式矣，也就是 LeetCode 頂面的 test case 輸入格式，親像圖：
 
 ![](../../pics/algo/20210914224422.png)
 
 也有袂少同學佇做 ACM 模式的題目，就定定疑惑：
 
 * 予我傳入數值，我會曉！
-* 予我傳入 array，我會曉！
+* 予我傳入陣列，我會曉！
 * 予我傳入 linked list，我也會曉！
 * **予我傳入 binary tree，我憒去矣，啥？傳入 binary tree？Binary tree 按怎傳？**
 
@@ -95,7 +95,7 @@ TreeNode* construct_binary_tree(const vector<int>& vec) {
 
 所以，若是逐家對 ACM 模式無夠了解，一定愛較捷去練習！
 
-按呢頂面的程式碼，咱根據 array 建構 binary tree，紲落來咱閣共這欉 binary tree 印出來，看覓敢是咱輸入的 binary tree 結構，遮就用著了 level order traversal，咱佇 [binary tree：level order traversal 登場！](https://mp.weixin.qq.com/s/4-bDKi7SdwfBGRm9FYduiA) 中講過。
+按呢頂面的程式碼，咱根據陣列建構 binary tree，紲落來咱閣共這欉 binary tree 印出來，看覓敢是咱輸入的 binary tree 結構，遮就用著了層次序巡迴，咱佇 [binary tree：層次序巡迴登場！](https://mp.weixin.qq.com/s/4-bDKi7SdwfBGRm9FYduiA) 中講過。
 
 
 完整測試程式碼像下跤按呢：
@@ -172,7 +172,7 @@ int main() {
 
 ```
 
-會當看出咱傳入的 array 是：`{4,1,6,0,2,5,7,-1,-1,-1,3,-1,-1,-1,8}`，遮是用 -1 來表示 `null`，
+會當看出咱傳入的陣列是：`{4,1,6,0,2,5,7,-1,-1,-1,3,-1,-1,-1,8}`，遮是用 -1 來表示 `null`，
 
 佮 [538.共 binary search tree 轉換做累加樹](https://mp.weixin.qq.com/s/rlJUFGCnXsIMX0Lg-fRpIw) 中的輸入是仝款的
 

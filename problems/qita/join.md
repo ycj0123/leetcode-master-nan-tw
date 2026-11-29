@@ -231,7 +231,7 @@ Go 語言程式碼
 
 目前 LeetCode-master 內底大部分題解已經補充了其他語言，毋過若是你發現了會當 optimization 的所在，猶原會當提交 PR 來 optimization。
 
-甚至發現佗位有語病，嘛歡迎提交 PR 來修改，譬像下跤按呢面：就是共「下表」更正做「subscript」
+甚至發現佗位有語病，嘛歡迎提交 PR 來修改，譬像下跤按呢面：就是共「下表」更正做「下添字（subscript）」
 
 <div align="center"><img src='../../pics/algo/20210811144337.png' width=500 alt=''></img></div>
 

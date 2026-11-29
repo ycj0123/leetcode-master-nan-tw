@@ -154,7 +154,7 @@ Directory 就佇影片播放器的正爿，完全按照程式碼隨想錄的順�
 
 所以，**酒香毋驚巷仔深，真正有價值的內容，無需要蹭熱度，想欲學習的人一定會揣著你**。
 
-目前《程式碼隨想錄》頂懸的 algorithm 講解影片總算更新完矣，後壁就有夠額的精力去更新 graph theory、sorting、進階 data structure 矣。
+目前《程式碼隨想錄》頂懸的 algorithm 講解影片總算更新完矣，後壁就有夠額的精力去更新 graph theory、排列（sort）、進階 data structure 矣。
 
 Algorithm 公開課全部發佈在 B 站頂懸，連結直達：[《程式碼隨想錄》algorithm 公開課](https://www.bilibili.com/video/BV1fA4y1o715)
 

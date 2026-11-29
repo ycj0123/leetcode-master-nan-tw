@@ -3,9 +3,9 @@
 
 誠濟錄友佇咧催更 graph theory，同時逐家也回饋面試中 depth-first search, DFS 佮 breadth-first search, BFS 也是最近定考的 type。
 
-其實佇《程式碼隨想錄》中的 binary tree 佮 backtracking algorithm 章節中已經講過 DFS 佮 BFS，binary tree 的 traversal 就是 DFS 佮 BFS 佇 binary tree 結構頂懸的應用，而 backtracking algorithm 本身就是 DFS，干焦是利用伊 backtracking 的過程。
+其實佇《程式碼隨想錄》中的 binary tree 佮 backtracking algorithm 章節中已經講過 DFS 佮 BFS，binary tree 的巡迴（traversal）就是 DFS 佮 BFS 佇 binary tree 結構頂懸的應用，而 backtracking algorithm 本身就是 DFS，干焦是利用伊 backtracking 的過程。
 
-按呢佇 graph theory 中，DFS 佮 BFS 就是佇 graph 頂懸的 traversal，graph 的儲存方式一般是 adjacency list 佮 adjacency matrix。
+按呢佇 graph theory 中，DFS 佮 BFS 就是佇 graph 頂懸的巡迴，graph 的儲存方式一般是 adjacency list 佮 adjacency matrix。
 
 我已經佇咧更新 graph theory 內容矣，毋過猶未更新完，**進前計畫是共更新完的部分先分享予[訓練營](./xunlianying.html)佮 [知識星球](./kstar.md) 錄友，等全部更新完了後才閣完整按呢分享到網站頂懸**。
 

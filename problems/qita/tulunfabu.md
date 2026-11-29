@@ -15,7 +15,7 @@ Graph theory 完整版目前已經開放在程式碼隨想錄網站：programmer
 * Depth-first search, DFS 佮 breadth-first search, BFS
 * Disjoint set
 * Minimum spanning tree, MST
-* Topological sort
+* 拓樸排列（topological sort）
 * Shortest path algorithm
 
 ![](../../pics/algo/20240613104436.png)
@@ -78,7 +78,7 @@ Graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是�
 
 而且 graph theory 應用廣泛，佇逐家做專案開發的時陣，或多或少攏會用著 graph theory 相關知識。
 
-例如：通訊網路（topological sort、shortest path algorithm）、社群網路（DFS、BFS）、路徑 optimization（shortest path algorithm）、任務排程（topological sort）、生物資訊學（基因為 node，edge）、遊戲開發（A* algorithm 等）等等
+例如：通訊網路（topological sort、shortest path algorithm）、社群網路（DFS、BFS）、路徑 optimization（shortest path algorithm）、任務排程（拓樸排列）、生物資訊學（基因為 node，edge）、遊戲開發（A* algorithm 等）等等
 
 為著保質保量更新 graph theory，**市面上所有的 algorithm 書籍，我攏看過**！
 
@@ -86,7 +86,7 @@ Graph theory 是誠重要的章節，也是逐家求職筆試面試，無論是�
 
 大名鼎鼎的《algorithm 4》以 graph theory 內容詳細閣圖解濟而予逐家好評，
 
-以 shortest path algorithm 為例，《algorithm 4》干焦講解了 Dijkstra algorithm（heap optimization）、SPFA（Bellman-Ford algorithm 根據 queue）佮 topological sort，
+以 shortest path algorithm 為例，《algorithm 4》干焦講解了 Dijkstra algorithm（heap optimization）、SPFA（Bellman-Ford algorithm 根據 queue）佮拓樸排列，
 
 而 Dijkstra 樸素版、Bellman_ford 樸素版、bellman_ford 之單源有限 shortest path、Floyd-Warshall algorithm、A* algorithm 以及逐个 shortest path algorithm 的優劣，並無講解。
 
@@ -140,7 +140,7 @@ ACM 輸入輸出模式是上考察候選人對程式碼細節掌握程度的。
 1 3 5
 ```
 
-表示有兩條路會當到 node 5，按呢儲存這个結果需要 two-dimensional（2D）array，最後才閣做伙輸出，LeetCode 是直接 return array 就好矣，毋過 ACM 模式要求咱家己輸出，遮就有細節矣。
+表示有兩條路會當到 node 5，按呢儲存這个結果需要二次元（two-dimensional）（2D）陣列（array），最後才閣做伙輸出，LeetCode 是直接 return 陣列就好矣，毋過 ACM 模式要求咱家己輸出，遮就有細節矣。
 
 就提干焦輸出一行 data，輸出 `1 2 4 5` 來講，
 
@@ -169,7 +169,7 @@ for (int i = 0 ; i < result.size() - 1; i++) {
 cout << result[result.size() - 1];
 ```
 
-按呢寫，最後一个 element 後壁就無空白矣。
+按呢寫，最後一个元素（element）後壁就無空白矣。
 
 這是誠濟錄友定定疏忽的，也是逐家刷習慣了 LeetCode（核心程式碼模式）根本袂注意著的細節。
 

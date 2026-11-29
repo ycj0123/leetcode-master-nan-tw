@@ -9,11 +9,11 @@ LeetCode 已經共劍指 Offer 題目下架，所以佇 KamaCoder 頂面共逐�
 
 [KamaCoder 題目連結](https://kamacoder.com/problempage.php?pid=1065)
 
-string 的右旋轉操作是共 string 尾部的若干個 character 轉移到 string 的頭前。給定一个 string s 佮一个 positive integer k，請編寫一个 function，共 string 中的後壁 k 个 character 徙到 string 的頭前，實作 string 的右旋轉操作。
+string 的右旋轉操作是共 string 尾部的若干個 character 轉移到 string 的頭前。給定一个 string s 佮一个正整數（positive 整數（integer）） k，請編寫一个函數（function），共 string 中的後壁 k 个 character 徙到 string 的頭前，實作 string 的右旋轉操作。
 
-例如，對輸入 string "abcdefg" 佮 integer 2 來講，function 應該共伊轉換做 "fgabcde"。
+例如，對輸入 string "abcdefg" 佮整數 2 來講，函數應該共伊轉換做 "fgabcde"。
 
-輸入：輸入攏總包含兩行，第一行為一个 positive integer k，代表右旋轉的位數。第二行為 string s，代表需要旋轉的 string。
+輸入：輸入攏總包含兩行，第一行為一个正整數 k，代表右旋轉的位數。第二行為 string s，代表需要旋轉的 string。
 
 輸出：輸出攏總一行，為進行了右旋轉操作後的 string。
 

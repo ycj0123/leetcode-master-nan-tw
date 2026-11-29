@@ -14,9 +14,9 @@
 | dummy head |  | 虛擬頭節點 | 參考樂詞網 dummy（虛擬）＋node（節點） | 31 (6) |
 | Sudoku |  | 數獨 | 台灣通用譯名 | 24 (4) |
 | monotonic queue |  | 單調佇列 | 參考樂詞網 monotonic（單調）＋queue（佇列） | 24 (2) |
-| rolling array |  | 滾動陣列 | 參考樂詞網 array（陣列） | 21 (12) |
-| depth-first traversal |  | 深度優先遍歷 | 參考樂詞網 depth-first（深度優先）＋traversal（遍歷） | 21 (8) |
-| breadth-first traversal |  | 廣度優先遍歷 | 參考樂詞網 breadth-first（廣度優先）＋traversal（遍歷） | 17 (8) |
+| rolling array | 輾動陣列 | 滾動陣列 | 參考樂詞網 array（陣列） | 21 (12) |
+| depth-first traversal | 深度優先巡迴 | 深度優先遍歷 | 參考樂詞網 depth-first（深度優先）＋traversal（遍歷） | 21 (8) |
+| breadth-first traversal | 廣度優先巡迴 | 廣度優先遍歷 | 參考樂詞網 breadth-first（廣度優先）＋traversal（遍歷） | 17 (8) |
 | null node |  | 空節點 | 參考樂詞網 null（空）＋node（節點） | 16 (8) |
 | bounded knapsack |  | 多重背包 | 參考樂詞網 knapsack problem（背包問題）與題庫慣用譯名 | 12 (4) |
 | edit distance |  | 編輯距離 | 參考樂詞網 edit（編輯）＋distance（距離） | 11 (2) |
@@ -29,7 +29,7 @@
 | directed cycle |  | 有向環 | 參考樂詞網 directed（有向）＋圖論「環」 | 6 (2) |
 | solution set |  | 解集 | 參考樂詞網 solution（解）＋set（集） | 5 (3) |
 | union by rank |  | 按秩合併 | 互斥集（並查集）台灣慣用譯名 | 5 (1) |
-| auxiliary array |  | 輔助陣列 | 參考樂詞網 auxiliary（輔助）＋array（陣列） | 4 (2) |
+| auxiliary array | 輔助陣列 | 輔助陣列 | 參考樂詞網 auxiliary（輔助）＋array（陣列） | 4 (2) |
 | longest increasing subsequence |  | 最長遞增次序列 | 參考樂詞網 subsequence（次序列） | 4 (2) |
 | container adapter |  | 容器配接器 | 參考樂詞網 container（容器）＋adapter（配接器） | 4 (3) |
 | Chebyshev distance |  | 切比雪夫距離 | 參考樂詞網 distance（距離）＋台灣數學譯名 | 4 (1) |

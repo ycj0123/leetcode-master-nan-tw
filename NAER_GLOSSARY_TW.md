@@ -6,17 +6,17 @@
 
 | 英文原文 | 台語譯名 | 原繁體中文譯名 | 樂詞網原始條目 | 出現篇數 |
 | --- | --- | --- | --- | ---: |
-| array |  | 陣列 | 陣列 | 203 |
-| traversal |  | 遍歷 | 遍歷 | 193 |
+| array | 陣列 | 陣列 | 陣列 | 203 |
+| traversal | 巡迴 | 遍歷 | 遍歷 | 193 |
 | time complexity |  | 時間複雜度 | 時間複雜度 | 171 |
-| element |  | 元素 | 元件；元素 | 148 |
+| element | 元素 | 元素 | 元件；元素 | 148 |
 | space complexity |  | 空間複雜度 | 空間複雜度 | 138 |
 | node |  | 節點 | 節點 | 127 |
 | recursion |  | 遞迴 | 遞迴 | 101 |
 | front end |  | 前端 | 前端 | 93 |
-| subscript |  | 下標 | 下標；附標 | 93 |
-| integer |  | 整數 | 整數 | 83 |
-| function |  | 函數 | 功能；函數；作用 | 76 |
+| subscript | 下添字 | 下標 | 下標；附標 | 93 |
+| integer | 整數 | 整數 | 整數 | 83 |
+| function | 函數 | 函數 | 功能；函數；作用 | 76 |
 | dynamic programming |  | 動態規劃 | 動態規劃 | 75 |
 | simulation |  | 模擬 | 模擬 | 73 |
 | binary tree |  | 二元樹 | 二元樹 | 72 |
@@ -42,7 +42,7 @@
 | state |  | 狀態 | 狀態；態；地位 | 38 |
 | greedy |  | 貪心法 | 貪心[法] | 37 |
 | queue |  | 佇列 | 隊列；佇列；排隊 | 37 |
-| sorting |  | 排序 | 排序；分類 | 37 |
+| sorting | 排列 | 排序 | 排序；分類 | 37 |
 | linked list |  | 鏈接串列 | 鏈接串列 | 36 |
 | backtracking algorithm |  | 回溯演算法 | 回溯演算法 | 34 |
 | combination |  | 組合 | 組合 | 34 |
@@ -52,21 +52,21 @@
 | matrix |  | 矩陣 | 矩陣；點陣；真值表；母式 | 33 |
 | graph theory |  | 圖論 | 圖論 | 32 |
 | loop |  | 迴圈 | 迴路；環；循環；環路 | 32 |
-| two-dimensional |  | 二維 | 二維 | 32 |
+| two-dimensional | 二次元 | 二維 | 二維 | 32 |
 | breadth-first search |  | 廣度優先搜尋 | 廣度優先搜尋 | 31 |
 | sequence |  | 序列 | 順序 | 31 |
 | depth-first search |  | 深度優先搜尋 | 深度優先搜尋 | 30 |
-| positive integer |  | 正整數 | 正整數 | 30 |
+| positive integer | 正整數 | 正整數 | 正整數 | 30 |
 | graph |  | 圖 | 圖形；圖 | 29 |
-| index |  | 索引 | 索引；指標 | 29 |
+| index | ín-tik-sù | 索引 | 索引；指標 | 29 |
 | permutation |  | 排列 | 排列；置換 | 29 |
 | depth |  | 深度 | 深度 | 28 |
 | memory |  | 記憶體 | 記憶體；記憶 | 28 |
 | open source |  | 開放原始碼 | 開放原始碼 | 28 |
-| level order traversal |  | 層次序走訪 | 層次序走訪；位準次序走訪 | 26 |
+| level order traversal | 層次序巡迴 | 層次序走訪 | 層次序走訪；位準次序走訪 | 26 |
 | ordered | 有排列的 | 有序 | 有序 | 26 |
-| post-order traversal |  | 後序遍歷 | 後序遍歷 | 25 |
-| preorder traversal |  | 前序遍歷 | 前序遍歷 | 24 |
+| post-order traversal | 後序巡迴 | 後序遍歷 | 後序遍歷 | 25 |
+| preorder traversal | 前序巡迴 | 前序遍歷 | 前序遍歷 | 24 |
 | subset |  | 子集 | 子集 | 24 |
 | container |  | 容器 | 容器 | 23 |
 | duplicate |  | 重複 | 重複 | 23 |
@@ -76,7 +76,7 @@
 | disjoint set |  | 互斥集 | 互斥集 | 22 |
 | head node |  | 頭節點 | 頭節點 | 22 |
 | left subtree |  | 左子樹 | 左子樹 | 22 |
-| one dimensional array |  | 一維陣列 | 一維陣列；一維數組 | 22 |
+| one dimensional array | 一次元陣列 | 一維陣列 | 一維陣列；一維數組 | 22 |
 | right subtree |  | 右子樹 | 右子樹 | 22 |
 | row |  | 列 | 列；橫列 | 22 |
 | global variable |  | 全域變數 | 總體變數 | 21 |
@@ -95,7 +95,7 @@
 | child node |  | 子節點 | 子節點 | 18 |
 | condition |  | 條件 | 條件；情況 | 18 |
 | hash |  | 雜湊 | 雜湊；散列 | 18 |
-| inorder traversal |  | 中序橫過 | 中序橫過 | 18 |
+| inorder traversal | 中序巡迴 | 中序遍歷 | 中序橫過 | 18 |
 | column |  | 行 | 欄；行；直行；縱行 | 17 |
 | default |  | 預設 | 預設；內定 | 17 |
 | directed graph |  | 有向圖 | 有向圖 | 17 |
@@ -113,7 +113,7 @@
 | log |  | 日誌 | 日誌；對數 | 12 |
 | negative number |  | 負數 | 負數 | 12 |
 | recursive call |  | 遞迴呼叫 | 遞迴呼叫 | 12 |
-| subarray |  | 子陣列 | 子陣列 | 12 |
+| subarray | 囝陣列 | 子陣列 | 子陣列 | 12 |
 | subtree |  | 子樹 | 子樹 | 12 |
 | value |  | 值 | 值；價值 | 12 |
 | binary search |  | 二元搜尋 | 二元搜尋 | 11 |
@@ -121,7 +121,7 @@
 | dictionary |  | 字典 | 字典；辭典 | 11 |
 | enumeration |  | 列舉 | 枚舉；列舉 | 11 |
 | heap |  | 堆積 | 堆 | 11 |
-| nonnegative integer |  | 非負整數 | 非負整數 | 11 |
+| nonnegative integer | 非負整數 | 非負整數 | 非負整數 | 11 |
 | undirected graph |  | 無向圖 | 無向圖 | 11 |
 | back end |  | 後端 | 後端 | 10 |
 | comparison |  | 比較 | 比較 | 10 |
@@ -133,7 +133,7 @@
 | exponential |  | 指數 | 指數 | 9 |
 | list |  | 串列 | 表列；清單；串列 | 9 |
 | minimum spanning tree |  | 最小生成樹 | 最小生成樹 | 9 |
-| ordered array |  | 有序陣列 | 有序陣列 | 9 |
+| ordered array | 有排列的陣列 | 有序陣列 | 有序陣列 | 9 |
 | red-black tree |  | 紅-黑樹 | 紅-黑樹 | 9 |
 | repository |  | 儲存庫 | 儲存庫 | 9 |
 | top of stack |  | 堆疊頂 | 堆疊頂 | 9 |
@@ -148,7 +148,7 @@
 | configuration |  | 組態 | 組態；組態確認 | 8 |
 | in degree |  | 輸入度 | 輸入度 | 8 |
 | library function |  | 函式庫函式 | 程式館函數 | 8 |
-| quick sort |  | 快速排序 | 快速分類；快速排序 | 8 |
+| quick sort | 快速排列 | 快速排序 | 快速分類；快速排序 | 8 |
 | stack space |  | 堆疊空間 | 堆疊空間 | 8 |
 | brute force method |  | 蠻力法 | 蠻力法 | 7 |
 | call stack |  | 呼叫堆疊 | 呼叫堆疊 | 7 |
@@ -165,7 +165,7 @@
 | reference |  | 參考 | 參考資料；參考 | 7 |
 | server |  | 伺服器 | 伺服器 | 7 |
 | solution |  | 解 | 解；解答 | 7 |
-| sparse graph |  | 數量很小的時候 | 稀疏圖形 | 7 |
+| sparse graph |  | 稀疏圖形 | 稀疏圖形 | 7 |
 | test data |  | 測試資料 | 測試資料 | 7 |
 | while loop |  | 迴圈 | 狀況循環 | 7 |
 | anagram |  | 迴文 | 迴文 | 6 |
@@ -184,7 +184,7 @@
 | spiral |  | 螺旋 | 螺旋；螺旋箍筋 | 6 |
 | stack overflow |  | 堆疊溢出 | 堆疊溢出 | 6 |
 | symmetric |  | 對稱 | 對稱的 | 6 |
-| topological sort |  | 拓蹼排序 | 拓蹼排序 | 6 |
+| topological sort | 拓樸排列 | 拓蹼排序 | 拓蹼排序 | 6 |
 | circular linked list |  | 循環鏈接串列 | 循環鏈接串列 | 5 |
 | debugging |  | 除錯 | 除錯 | 5 |
 | exception |  | 異常 | 異常；例外 | 5 |
@@ -207,7 +207,7 @@
 | bottom-up |  | 由下而上 | 由下而上 | 4 |
 | brace |  | 大括號 | 大括號 | 4 |
 | bug |  | 錯誤 | 錯誤 | 4 |
-| character array |  | 字元陣列 | 字元陣列 | 4 |
+| character array | 字元陣列 | 字元陣列 | 字元陣列 | 4 |
 | DFS |  | 只能用深搜 | df 命令（Unix） | 4 |
 | directed acyclic graph |  | 有向非循環圖 | 有向非循環圖 | 4 |
 | double-ended queue |  | 雙端佇列 | 雙端佇列 | 4 |
@@ -222,7 +222,7 @@
 | monotonic |  | 單調 | 單調 | 4 |
 | out degree |  | 外度數 | 外度數 | 4 |
 | overflow |  | 溢位 | 溢位；超限 | 4 |
-| package |  | 我們在做專案安裝套件 | 包；套裝軟體；組件；程式包 | 4 |
+| package |  | 套件 | 包；套裝軟體；組件；程式包 | 4 |
 | prefix |  | 前綴 | 前置；前綴 | 4 |
 | programmer |  | 程式設計師 | 程式設計師；程式師 | 4 |
 | readability |  | 可讀性 | 可讀性 | 4 |
@@ -240,9 +240,9 @@
 | database |  | 資料庫 | 資料庫；數據庫 | 3 |
 | degree |  | 度 | 度；階次；程度 | 3 |
 | doubly linked list |  | 雙鏈接串列 | 雙鏈接串列 | 3 |
-| dynamic array |  | vector | 動態陣列 | 3 |
+| dynamic array | 動態陣列 | vector | 動態陣列 | 3 |
 | Floyd-Warshall algorithm |  | 瓦沙耳最短路徑演算法 | 福洛伊德－瓦沙耳最短路徑演算法；Floyd-Warshall 演算法 | 3 |
-| heap sort |  | 錐形排序法 | 錐形排序法 | 3 |
+| heap sort | 錐形排列法 | 錐形排序法 | 錐形排序法 | 3 |
 | histogram |  | 直方圖 | 直方圖 | 3 |
 | invariant |  | 不變 | 不變 | 3 |
 | iterator |  | 疊代器 | 疊代器 | 3 |
@@ -250,7 +250,7 @@
 | logic |  | 邏輯 | 邏輯 | 3 |
 | module |  | 模組 | 模組；程式區塊 | 3 |
 | preprocessing |  | 預處理 | 預處理 | 3 |
-| process |  | 也要執行電腦的各種處理程序 | 處理；過程 | 3 |
+| process |  | 處理程序 | 處理；過程 | 3 |
 | reverse Polish notation |  | 反波蘭記法 | 反波蘭記法；逆Polish記法 | 3 |
 | script |  | 腳本 | 手跡；劇本；原本；腳本 | 3 |
 | separator |  | 插入分隔符 | 分離符；分離器 | 3 |
@@ -258,7 +258,7 @@
 | stack bottom |  | 堆疊底端 | 堆疊底端 | 3 |
 | struct |  | 構 | 構 | 3 |
 | symbol table |  | 符號表 | 符號表 | 3 |
-| thread |  | 程式裡還有不同的處理程序執行緒 | 線；穿線；引線 | 3 |
+| thread |  | 執行緒 | 線；穿線；引線 | 3 |
 | unordered |  | 無序的 | 無序的 | 3 |
 | A* algorithm |  | 演算法 | A*演算法 | 2 |
 | addressing |  | 定址 | 定址 | 2 |
@@ -267,7 +267,7 @@
 | Bellman-Ford algorithm |  | 福特演算法 | 貝爾曼－福特演算法 | 2 |
 | bracket |  | 括號 | 括號；支架 | 2 |
 | brute force searching |  | 蠻力搜尋 | 蠻力搜尋 | 2 |
-| client |  | 檔案後面就是要放我們客戶端 | 客戶 | 2 |
+| client |  | 客戶 | 客戶 | 2 |
 | comment |  | 註解 | 註解；說明；意見 | 2 |
 | data |  | 資料 | 資料；數據 | 2 |
 | directed tree |  | 有向樹 | 有向樹 | 2 |
@@ -288,9 +288,9 @@
 | pseudocode |  | 偽碼 | 偽[代]碼 | 2 |
 | quadruple |  | 四元組 | 四倍；四元的；四元組 | 2 |
 | sequential storage |  | 順序儲存器 | 順序儲存器 | 2 |
-| signed integer |  | 帶正負號整數 | 帶正負號整數 | 2 |
+| signed integer | 帶正負號整數 | 帶正負號整數 | 帶正負號整數 | 2 |
 | slicing |  | 切片 | 切片 | 2 |
-| sorted array |  | 已排序陣列 | 已排序陣列 | 2 |
+| sorted array | 已排列陣列 | 已排序陣列 | 已排序陣列 | 2 |
 | standard input |  | 標準輸入 | 標準輸入 | 2 |
 | standard library |  | 標準函式庫 | 標準程式館 | 2 |
 | state transition |  | 狀態變遷 | 狀態變遷 | 2 |
@@ -298,22 +298,22 @@
 | symmetry |  | 對稱性 | 對稱性 | 2 |
 | syntax highlighting |  | 語法高亮度顯示 | 語法高亮度顯示 | 2 |
 | text |  | 文字 | 正文；本文；文本；文字 | 2 |
-| three-dimensional |  | 三維 | 三維 | 2 |
+| three-dimensional | 三次元 | 三維 | 三維 | 2 |
 | triple |  | 三元組 | 三元組 | 2 |
 | type |  | 類型 | 類型；型式 | 2 |
 | upper bound |  | 上界 | 上界；上限 | 2 |
 | width |  | 寬度 | 寬度 | 2 |
-| accept |  | 所以這也是為什麼很多同學通過 | 接受 | 1 |
+| accept |  | 通過 | 接受 | 1 |
 | arithmetic expression |  | 算術表式 | 算術表式 | 1 |
 | asymptotic time complexity |  | 漸近時間複雜度 | 漸近時間複雜度 | 1 |
 | attribute |  | 屬性 | 屬性 | 1 |
 | AVL tree |  | 樹 | AVL樹 | 1 |
 | bidirectional |  | 雙向 | 雙向的；雙向 | 1 |
-| binary sort tree |  | 二元排序樹 | 二元排序樹 | 1 |
+| binary sort tree | 二元排列樹 | 二元排序樹 | 二元排序樹 | 1 |
 | bisection method |  | 對分法 | 對分法 | 1 |
 | bitmap |  | 位元映像 | 點陣圖；位元映像 | 1 |
 | bitwise operation |  | 按位元運算 | 按位元運算 | 1 |
-| bucket sort |  | 桶排序 | 桶排序；儲存區排序 | 1 |
+| bucket sort | 桶排列 | 桶排序 | 桶排序；儲存區排序 | 1 |
 | built in |  | 內建 | 內建 | 1 |
 | C++ |  | STL | C++語言 | 1 |
 | chaining |  | 鍊接 | 鍊接 | 1 |
@@ -329,22 +329,22 @@
 | connected subgraph |  | 連接子圖 | 連接子圖 | 1 |
 | connectivity |  | 連通性 | 連接性 | 1 |
 | control statement |  | 控制陳述式 | 控制敘述 | 1 |
-| cycle |  | 說明如果連上這條邊圖中會出現環 | 循環；週期 | 1 |
+| cycle |  | 循環 | 循環；週期 | 1 |
 | data consistency |  | 資料一致性 | 資料一致性 | 1 |
 | data type |  | 資料類型 | 資料類型 | 1 |
 | denominator |  | 分母 | 分母 | 1 |
 | descending order |  | 遞降次序 | 遞降次序 | 1 |
-| dimension |  | 判斷棋盤是否合法有如下三個維度 | 維；尺度 | 1 |
-| disconnected graph |  | 則為非連接圖 | 不連接圖形 | 1 |
+| dimension | 次元 | 維度 | 維；尺度 | 1 |
+| disconnected graph |  | 不連接圖 | 不連接圖形 | 1 |
 | distributed system |  | 分散式系統 | 分散式系統 | 1 |
-| divide and conquer |  | 也可以說是分治法 | 分治[法] | 1 |
+| divide and conquer |  | 分治法 | 分治[法] | 1 |
 | empty graph |  | 空圖 | 空圖 | 1 |
 | empty stack |  | 空堆疊 | 空堆疊 | 1 |
 | encapsulation |  | 封裝 | 封閉；封裝 | 1 |
 | encoding |  | 編碼 | 編碼 | 1 |
 | Euclidean distance |  | 歐幾里德距離 | 歐幾里德距離 | 1 |
 | exhaustive search |  | 竭盡式搜尋 | 徹查；竭盡式搜尋 | 1 |
-| hashing |  | 就要考慮雜湊法 | 散列定址法 | 1 |
+| hashing |  | 雜湊法 | 散列定址法 | 1 |
 | header file |  | 標頭檔 | 標頭檔案 | 1 |
 | height-balanced binary search tree |  | 高度平衡二元搜尋樹 | 高度平衡二元搜尋樹 | 1 |
 | heuristic function |  | 試探函數 | 試探函數 | 1 |
@@ -354,9 +354,9 @@
 | infix |  | 中綴 | 中綴 | 1 |
 | infix syntax |  | 中置語法 | 中置語法 | 1 |
 | inheritance |  | 繼承 | 繼承 | 1 |
-| insertion sort |  | 插入分類 | 插入分類 | 1 |
+| insertion sort | 插入排列 | 插入分類 | 插入分類 | 1 |
 | int |  | targetSum | 頂層網域名稱；國際性組織之區域名稱 | 1 |
-| integer division |  | 整數除法 | 整數除法 | 1 |
+| integer division | 整數除法 | 整數除法 | 整數除法 | 1 |
 | interpreter |  | 解譯器 | 解譯器 | 1 |
 | IP address |  | 址 | IP位址 | 1 |
 | isomorphic |  | 同形的 | 同形的 | 1 |
@@ -370,14 +370,14 @@
 | map |  | 映射 | 映射；映成表；地區圖；圖解；映像；標定（網）；圖；圖像；變換；變址 | 1 |
 | mathematical induction |  | 數學歸納法 | 數學歸納法 | 1 |
 | member variable |  | 成員變數 | 成員變數 | 1 |
-| memory leak |  | 很可能會因一些錯誤的程式碼寫法而導致記憶體洩漏 | 記憶體漏失 | 1 |
-| modulo |  | 我們會再對數值做一個取模 | 模數 | 1 |
+| memory leak |  | 記憶體漏失 | 記憶體漏失 | 1 |
+| modulo |  | 模數 | 模數 | 1 |
 | monotonically increasing |  | 單調增加 | 單調增加 | 1 |
 | name space |  | 名稱空間 | 名稱空間 | 1 |
 | necessary and sufficient condition |  | 必要及充分條件 | 必要及充分條件 | 1 |
 | number theory |  | 數論 | 數論 | 1 |
 | numerator |  | 分子 | 分子 | 1 |
-| one dimension |  | 一維 | 一維 | 1 |
+| one dimension | 一次元 | 一維 | 一維 | 1 |
 | operand |  | 運算元 | 運算元 | 1 |
 | operator precedence |  | 運算子在先 | 運算子在先 | 1 |
 | optimization |  | 最佳化 | 最佳化 | 1 |
@@ -403,7 +403,7 @@
 | shortcut key |  | 捷徑鍵 | 捷徑鍵 | 1 |
 | skip list |  | 跨越列表 | 跨越列表 | 1 |
 | software engineer |  | 軟體工程師 | 軟體工程師 | 1 |
-| sort |  | 排序 | 排序；分類 | 1 |
+| sort | 排列 | 排序 | 排序；分類 | 1 |
 | spanning tree |  | 選距離生成樹 | 跨距樹 | 1 |
 | static variable |  | 靜態變數 | 靜態變數 | 1 |
 | stress test |  | 壓力測試 | 壓力測試 | 1 |

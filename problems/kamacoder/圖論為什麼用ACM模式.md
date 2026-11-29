@@ -21,7 +21,7 @@ Graph theory 的輸入難佇 graph 的儲存結構，**若是無練習過 adjace
 
 舉一个例，對 LeetCode [797.所有可能的路徑](https://leetcode.com/problems/all-paths-from-source-to-target/description/) 來講，錄友了解 depth-first search, DFS 了後，這道題目就是 template 題，是送分題。 
 
-若是面試的時陣出一道原題（筆試攏是 ACM 模式，部分面試嘛是 ACM 模式），袂少熟練刷 LeetCode 的錄友攏難住矣，**因為毋知影 graph 應該按怎存，嘛毋知影家己存的 graph 按怎去 traversal**。
+若是面試的時陣出一道原題（筆試攏是 ACM 模式，部分面試嘛是 ACM 模式），袂少熟練刷 LeetCode 的錄友攏難住矣，**因為毋知影 graph 應該按怎存，嘛毋知影家己存的 graph 按怎去巡迴（traversal）**。
 
 就算面試的時陣，有的面試官予你用核心程式碼模式做題，當你寫出程式碼了後，**面試官補充一句：這个 graph 你是按怎存的**？ 
 
@@ -40,7 +40,7 @@ Graph theory 的輸入難佇 graph 的儲存結構，**若是無練習過 adjace
 1 3 5
 ```
 
-表示有兩條路會當到 node 5，啊儲存這个結果需要 two-dimensional（2D）array，最後才閣做伙輸出，LeetCode 是直接 return array 就好矣，毋過 ACM 模式要求咱家己輸出，遮就有細節矣。
+表示有兩條路會當到 node 5，啊儲存這个結果需要二次元（two-dimensional）（2D）陣列（array），最後才閣做伙輸出，LeetCode 是直接 return 陣列就好矣，毋過 ACM 模式要求咱家己輸出，遮就有細節矣。
 
 就提干焦輸出一行 data，輸出 `1 2 4 5` 來講，
 
@@ -69,7 +69,7 @@ for (int i = 0 ; i < result.size() - 1; i++) {
 cout << result[result.size() - 1];
 ```
 
-按呢寫，最後一个 element 後壁就無空白矣。
+按呢寫，最後一个元素（element）後壁就無空白矣。
 
 這是真濟錄友定定疏忽的，嘛是逐家刷習慣了 LeetCode（核心程式碼模式）根本袂注意著的細節。
 

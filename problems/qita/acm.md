@@ -35,7 +35,7 @@ KamaCoder 網址：[https://kamacoder.com](https://kamacoder.com)
 
 因為逐家練習 ACM 模式無需要遐濟題目，有一个循序漸進的練習過程就好矣。
 
-這 25 道題目包含了 array、linked list、hash table、string、binary tree、dynamic programming, DP 以及 graph 的題目，常見的輸入輸出方式攏涵蓋矣。
+這 25 道題目包含了陣列（array）、linked list、hash table、string、binary tree、dynamic programming, DP 以及 graph 的題目，常見的輸入輸出方式攏涵蓋矣。
 
 **這是上精華的 25 道題目**！
 

@@ -16,12 +16,12 @@
 </p>
 
 > [!NOTE]
-> **漢字台文（台語漢字）整理說明佮版權聲明**
+> **台文版整理說明佮版權聲明**
 >
-> 本 repository 是由原專案 [youngyangyang04/LeetCode-master](https://github.com/youngyangyang04/leetcode-master) 透過 AI 輔助翻譯並整理做**漢字台文（台語漢字）**，主要依據教育部《臺灣台語常用詞辭典》（`kautian.ods`）佮 `apply-template.ods` 規範進行用字佮詞彙調整，並保留英文電腦科學（CS）專有名詞。
+> 本 repository 是由原專案 [youngyangyang04/LeetCode-master](https://github.com/youngyangyang04/leetcode-master) 透過 AI 輔助翻譯並整理做**漢字台文（台語漢字）**，主要依據教育部《臺灣台語常用詞辭典》（`kautian.ods`）佮 `apply-template.ods` 規範進行用字佮詞彙調整（相關詞表會當參考 [NAER_GLOSSARY_TW.md](./NAER_GLOSSARY_TW.md)、[GLOSSARY_TW.md](./GLOSSARY_TW.md) 佮 [TAIWANESE_STYLE_GLOSSARY.md](./TAIWANESE_STYLE_GLOSSARY.md)）。
 >
 > 為著貼近台灣 engineer 的閱讀佮開發習慣，本 repository 也包含下跤的調整：
-> - **專有名詞保留英文**：各篇文件中的電腦科學專有名詞直接保留英文原文（親像 `array`、`binary search`、`DFS`、`BFS`、`DP`、`BST` 等），方便佮國際技術文件接軌。
+> - **術語雙語標註佮部分保留英文**：有訂定台語譯名的專業術語，佇各篇文件頭一擺出現的時陣會附註英文原文（親像 `陣列（array）`、`巡迴（traversal）`；常用縮寫詞，譬論講 `DFS`、`BFS`、`DP`、`BST` 等等佇頭一擺展開以後改以英文縮寫呈現）；猶未訂台語譯名的專有名詞就暫時保留英文原文，方便佮國際技術文件接軌。
 > - **圖片本機化佮壓縮**：共原本的外部圖床圖片全數 táng-lóo 並壓縮囥佇本機 `pics/` directory，確保佇 GitHub 頁面頂懸會當穩定正常顯示。
 > - **連結本地化**：共題目連結對中國大陸站（`leetcode.cn`）更新做台灣 engineer 慣用的英文國際版網站（`leetcode.com`），並共原網站站內連結轉做本 repository 的相對路徑。
 >
